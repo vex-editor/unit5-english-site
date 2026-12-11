@@ -1,0 +1,2396 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#050b12">
+<title>Unit 5 — The Greenhouse Effect | تانية بكالوريا</title>
+<meta name="description" content="منصة تعلّم تفاعلية للوحدة الخامسة (The Greenhouse Effect) من منهج اللغة الإنجليزية — الصف الثاني الثانوي نظام البكالوريا. مفردات، شرح، تدريبات بتغذية راجعة، ومتابعة تقدّم.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23050b12'/><text x='50' y='68' font-size='52' font-family='system-ui' font-weight='700' fill='%2338e0a8' text-anchor='middle'>5</text></svg>">
+<style>
+:root{
+  --bg:#050b12;
+  --bg2:#07131c;
+  --ink:#eef4f8;
+  --ink-2:#a9bccb;
+  --ink-3:#6f8698;
+  --glass:rgba(255,255,255,.055);
+  --glass-2:rgba(255,255,255,.085);
+  --line:rgba(255,255,255,.10);
+  --line-2:rgba(255,255,255,.16);
+  --acc:#38e0a8;
+  --acc-2:#43b6f7;
+  --warn:#ffb454;
+  --bad:#ff6b6b;
+  --ok:#38e0a8;
+  --r:22px;
+  --r-s:14px;
+  --sh:0 18px 44px -18px rgba(0,0,0,.85);
+  --f:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans Arabic","Noto Kufi Arabic",Roboto,"Helvetica Neue",Tahoma,system-ui,sans-serif;
+  --fe:ui-sans-serif,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --safe:env(safe-area-inset-bottom,0px);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+html{background:var(--bg)}
+body{
+  font-family:var(--f);
+  color:var(--ink);
+  background:
+    radial-gradient(900px 600px at 88% -8%, rgba(56,224,168,.16), transparent 62%),
+    radial-gradient(760px 520px at 8% 4%, rgba(67,182,247,.14), transparent 60%),
+    radial-gradient(1000px 700px at 50% 108%, rgba(56,224,168,.07), transparent 65%),
+    linear-gradient(180deg,#050b12 0%,#061019 48%,#040a10 100%);
+  background-attachment:fixed;
+  min-height:100vh;
+  line-height:1.65;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(rgba(255,255,255,.045) 1px, transparent 1px);
+  background-size:3px 3px;opacity:.5;mix-blend-mode:overlay;
+}
+.en{font-family:var(--fe);direction:ltr;unicode-bidi:isolate;letter-spacing:.005em}
+.wrap{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:0 16px 130px}
+h1,h2,h3,h4{margin:0;line-height:1.25;letter-spacing:-.018em;font-weight:700}
+p{margin:0}
+a{color:var(--acc-2);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;font-size:inherit;color:inherit;border:0;background:none;cursor:pointer}
+
+/* ---------- top bar ---------- */
+.topbar{
+  position:sticky;top:0;z-index:40;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:calc(10px + env(safe-area-inset-top,0px)) 16px 10px;
+  background:linear-gradient(180deg,rgba(5,11,18,.92),rgba(5,11,18,.62) 70%,rgba(5,11,18,0));
+  backdrop-filter:blur(18px) saturate(150%);
+  -webkit-backdrop-filter:blur(18px) saturate(150%);
+}
+.brand{display:flex;align-items:center;gap:11px;min-width:0}
+.brand-mark{
+  width:40px;height:40px;flex:0 0 40px;border-radius:13px;
+  display:grid;place-items:center;
+  font-family:var(--fe);font-weight:800;font-size:19px;color:#04120d;
+  background:linear-gradient(145deg,#5df0bd,#26c4f0);
+  box-shadow:0 8px 22px -8px rgba(56,224,168,.75), inset 0 1px 0 rgba(255,255,255,.5);
+}
+.brand-txt{min-width:0}
+.brand-en{font-family:var(--fe);font-size:12.5px;font-weight:650;letter-spacing:.02em;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;direction:ltr;text-align:right}
+.brand-ar{font-size:11.5px;color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.icon-btn{
+  width:38px;height:38px;flex:0 0 38px;border-radius:12px;display:grid;place-items:center;
+  background:var(--glass);border:1px solid var(--line);color:var(--ink-2);
+  transition:transform .18s ease,border-color .18s ease,color .18s ease;
+}
+.icon-btn:active{transform:scale(.94)}
+.icon-btn.on{color:var(--acc);border-color:rgba(56,224,168,.45);background:rgba(56,224,168,.10)}
+svg{display:block}
+
+/* ---------- glass ---------- */
+.card{
+  background:linear-gradient(160deg,rgba(255,255,255,.075),rgba(255,255,255,.028));
+  border:1px solid var(--line);
+  border-radius:var(--r);
+  backdrop-filter:blur(22px) saturate(150%);
+  -webkit-backdrop-filter:blur(22px) saturate(150%);
+  box-shadow:var(--sh), inset 0 1px 0 rgba(255,255,255,.07);
+  padding:18px;
+}
+.card.tight{padding:14px}
+.card.flat{box-shadow:none}
+.sect{margin:26px 0 12px;display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.sect h2{font-size:17px}
+.sect .sub{font-size:12px;color:var(--ink-3)}
+
+/* ---------- hero ---------- */
+.hero{padding:16px 0 4px}
+.hero .kicker{
+  display:inline-flex;align-items:center;gap:7px;font-size:11.5px;font-weight:650;
+  color:var(--acc);background:rgba(56,224,168,.10);border:1px solid rgba(56,224,168,.28);
+  padding:5px 11px;border-radius:999px;margin-bottom:14px;
+}
+.hero h1{font-size:30px;letter-spacing:-.03em;line-height:1.12}
+.hero h1 .ar{display:block;font-size:15px;font-weight:500;color:var(--ink-2);margin-top:7px;letter-spacing:0}
+.hero p.lede{margin-top:12px;font-size:14px;color:var(--ink-2);max-width:56ch}
+.hero-meta{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.chip{
+  font-size:11.5px;color:var(--ink-2);background:rgba(255,255,255,.05);
+  border:1px solid var(--line);padding:4px 10px;border-radius:999px;
+}
+.chip.acc{color:var(--acc);border-color:rgba(56,224,168,.3);background:rgba(56,224,168,.08)}
+
+/* ---------- progress ring ---------- */
+.ring-wrap{display:flex;align-items:center;gap:16px}
+.ring{position:relative;flex:0 0 auto}
+.ring svg{transform:rotate(-90deg)}
+.ring .track{stroke:rgba(255,255,255,.09)}
+.ring .bar{stroke:url(#grad);stroke-linecap:round;transition:stroke-dashoffset .9s cubic-bezier(.22,.9,.28,1)}
+.ring .mid{
+  position:absolute;inset:0;display:grid;place-items:center;text-align:center;
+}
+.ring .mid b{font-family:var(--fe);font-size:22px;font-weight:750;letter-spacing:-.03em;display:block;line-height:1}
+.ring .mid span{font-size:10px;color:var(--ink-3);display:block;margin-top:3px}
+.ring-meta{min-width:0}
+.ring-meta h3{font-size:15px}
+.ring-meta p{font-size:12.5px;color:var(--ink-2);margin-top:5px}
+
+/* ---------- stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.stat{padding:13px 14px;border-radius:var(--r-s);background:rgba(255,255,255,.045);border:1px solid var(--line)}
+.stat b{display:block;font-family:var(--fe);font-size:21px;font-weight:750;letter-spacing:-.03em;line-height:1.1}
+.stat span{display:block;font-size:11.5px;color:var(--ink-3);margin-top:4px}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  min-height:46px;padding:0 18px;border-radius:14px;font-weight:650;font-size:14.5px;
+  background:var(--glass-2);border:1px solid var(--line-2);color:var(--ink);
+  transition:transform .16s ease,background .2s ease,border-color .2s ease,box-shadow .2s ease;
+}
+.btn:active{transform:scale(.975)}
+.btn.primary{
+  background:linear-gradient(140deg,#4fe8b4,#2fc9f2);
+  color:#04140f;border:0;
+  box-shadow:0 14px 30px -14px rgba(56,224,168,.8), inset 0 1px 0 rgba(255,255,255,.45);
+}
+.btn.ghost{background:transparent}
+.btn.wide{width:100%}
+.btn.sm{min-height:38px;padding:0 13px;font-size:13px;border-radius:11px}
+.btn[disabled]{opacity:.45;pointer-events:none}
+
+/* ---------- lesson map ---------- */
+.lesson-item{
+  display:flex;align-items:center;gap:13px;padding:14px;border-radius:var(--r-s);
+  background:rgba(255,255,255,.038);border:1px solid var(--line);width:100%;text-align:right;
+  transition:background .2s ease,border-color .2s ease,transform .16s ease;
+}
+.lesson-item:active{transform:scale(.99)}
+.lesson-item .num{
+  flex:0 0 38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  font-family:var(--fe);font-weight:750;font-size:13px;color:var(--acc);
+  background:rgba(56,224,168,.10);border:1px solid rgba(56,224,168,.22);
+}
+.lesson-item.done .num{background:linear-gradient(140deg,#4fe8b4,#2fc9f2);color:#04140f;border:0}
+.lesson-item .li-t{min-width:0;flex:1}
+.lesson-item .li-t b{display:block;font-size:14px;font-weight:650}
+.lesson-item .li-t .en{font-size:11.5px;color:var(--ink-3);margin-top:2px;display:block}
+.lesson-item .li-t small{display:block;font-size:11.5px;color:var(--ink-3);margin-top:4px}
+.tick{flex:0 0 auto;color:var(--acc);opacity:0;transition:opacity .3s ease}
+.lesson-item.done .tick{opacity:1}
+
+/* ---------- vocab ---------- */
+.toolbar{display:flex;gap:8px;align-items:center;margin:14px 0 10px}
+.search{
+  flex:1;display:flex;align-items:center;gap:9px;padding:0 13px;min-height:44px;
+  background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:13px;
+}
+.search input{
+  flex:1;background:none;border:0;outline:none;color:var(--ink);font-family:inherit;font-size:14px;min-width:0;
+}
+.search input::placeholder{color:var(--ink-3)}
+.filters{display:flex;gap:7px;overflow-x:auto;padding:2px 0 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.filters::-webkit-scrollbar{display:none}
+.fchip{
+  white-space:nowrap;font-size:12.5px;padding:7px 13px;border-radius:999px;
+  background:rgba(255,255,255,.045);border:1px solid var(--line);color:var(--ink-2);
+  transition:all .18s ease;
+}
+.fchip.on{color:#04140f;background:linear-gradient(140deg,#4fe8b4,#2fc9f2);border-color:transparent;font-weight:650}
+
+.word-card{
+  padding:15px;border-radius:18px;margin-bottom:10px;width:100%;text-align:right;
+  background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.028));
+  border:1px solid var(--line);
+  backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+  transition:transform .16s ease,border-color .2s ease;
+}
+.word-card:active{transform:scale(.992)}
+.wc-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.wc-w{font-family:var(--fe);font-size:17.5px;font-weight:700;letter-spacing:-.01em;direction:ltr;text-align:left}
+.wc-ar{font-size:13.5px;color:var(--acc);margin-top:2px}
+.wc-def{font-size:12.5px;color:var(--ink-2);margin-top:8px;line-height:1.55}
+.wc-foot{display:flex;align-items:center;gap:8px;margin-top:11px;flex-wrap:wrap}
+.tag{font-size:10.5px;padding:3px 8px;border-radius:7px;background:rgba(255,255,255,.06);color:var(--ink-3);border:1px solid var(--line)}
+.tag.book{color:var(--acc);background:rgba(56,224,168,.09);border-color:rgba(56,224,168,.24)}
+.tag.text{color:var(--acc-2);background:rgba(67,182,247,.09);border-color:rgba(67,182,247,.24)}
+.tag.extra{color:var(--warn);background:rgba(255,180,84,.09);border-color:rgba(255,180,84,.24)}
+.speak-btn{
+  width:34px;height:34px;flex:0 0 34px;border-radius:10px;display:grid;place-items:center;
+  background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--ink-2);
+}
+.speak-btn:active{transform:scale(.92)}
+.speak-btn.on{color:var(--acc);border-color:rgba(56,224,168,.4)}
+
+/* ---------- word sheet ---------- */
+.sheet-mask{
+  position:fixed;inset:0;z-index:60;background:rgba(3,7,11,.62);
+  backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  opacity:0;pointer-events:none;transition:opacity .28s ease;
+}
+.sheet-mask.open{opacity:1;pointer-events:auto}
+.sheet{
+  position:fixed;left:0;right:0;bottom:0;z-index:61;max-height:88vh;overflow-y:auto;
+  background:linear-gradient(180deg,rgba(16,28,38,.98),rgba(8,16,23,.99));
+  border-top:1px solid var(--line-2);
+  border-radius:26px 26px 0 0;
+  transform:translateY(102%);transition:transform .38s cubic-bezier(.22,.9,.28,1);
+  padding:10px 18px calc(26px + var(--safe));
+  -webkit-overflow-scrolling:touch;
+}
+.sheet.open{transform:translateY(0)}
+.sheet .grab{width:40px;height:4px;border-radius:99px;background:rgba(255,255,255,.22);margin:6px auto 16px}
+.sheet-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.sheet h3{font-family:var(--fe);font-size:23px;font-weight:750;letter-spacing:-.02em;direction:ltr;text-align:left}
+.sheet .ar-big{font-size:15px;color:var(--acc);margin-top:3px}
+.kv{margin-top:16px;border-top:1px solid var(--line);padding-top:13px}
+.kv:first-of-type{border-top:0}
+.kv .k{font-size:11px;color:var(--ink-3);letter-spacing:.02em;margin-bottom:5px}
+.kv .v{font-size:14px;color:var(--ink)}
+.kv .v .en{font-size:14px}
+.pillrow{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+.pill{font-size:12px;padding:4px 10px;border-radius:8px;background:rgba(255,255,255,.055);border:1px solid var(--line);color:var(--ink-2)}
+.pill.ant{color:#ffb0b0;background:rgba(255,107,107,.08);border-color:rgba(255,107,107,.2)}
+.pill.syn{color:#a8f0d4;background:rgba(56,224,168,.08);border-color:rgba(56,224,168,.2)}
+.hook{
+  margin-top:14px;padding:13px;border-radius:14px;
+  background:linear-gradient(150deg,rgba(67,182,247,.10),rgba(56,224,168,.06));
+  border:1px solid rgba(67,182,247,.22);
+}
+.hook .k{color:var(--acc-2)}
+
+/* ---------- lesson detail ---------- */
+.lhead{margin:6px 0 4px}
+.lhead .en{font-size:12px;color:var(--acc);letter-spacing:.06em;text-transform:uppercase;font-weight:650}
+.lhead h1{font-size:24px;margin-top:6px}
+.lhead .sub{font-size:13.5px;color:var(--ink-2);margin-top:6px}
+.step{
+  padding:16px;border-radius:16px;background:rgba(255,255,255,.04);
+  border:1px solid var(--line);margin-bottom:10px;
+}
+.step h4{font-size:14.5px;margin-bottom:8px;display:flex;gap:9px;align-items:center}
+.step h4 .dot{width:7px;height:7px;border-radius:99px;background:var(--acc);flex:0 0 7px;box-shadow:0 0 12px rgba(56,224,168,.8)}
+.step p{font-size:13.8px;color:var(--ink-2);line-height:1.72}
+.step p+p{margin-top:9px}
+.step b{color:var(--ink);font-weight:650}
+.eg{
+  margin-top:10px;padding:11px 12px;border-radius:11px;
+  background:rgba(0,0,0,.28);border:1px solid var(--line);
+}
+.eg .en{font-size:13.5px;color:#d8f7ec;line-height:1.6}
+.eg .ar{font-size:12px;color:var(--ink-3);margin-top:5px}
+.trap{border-color:rgba(255,180,84,.28);background:rgba(255,180,84,.055)}
+.trap h4 .dot{background:var(--warn);box-shadow:0 0 12px rgba(255,180,84,.7)}
+.exam{border-color:rgba(67,182,247,.26);background:rgba(67,182,247,.055)}
+.exam h4 .dot{background:var(--acc-2);box-shadow:0 0 12px rgba(67,182,247,.7)}
+table.tbl{width:100%;border-collapse:collapse;margin-top:10px;font-size:12.8px}
+table.tbl th,table.tbl td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}
+table.tbl th{color:var(--ink-3);font-weight:600;font-size:11.5px}
+table.tbl td .en{font-size:12.8px}
+table.tbl tr:last-child td{border-bottom:0}
+.note{
+  font-size:12.5px;color:var(--ink-3);padding:11px 13px;border-radius:11px;
+  background:rgba(255,255,255,.03);border:1px dashed var(--line-2);margin-top:12px;
+}
+
+/* ---------- quiz ---------- */
+.q-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+.q-prog{flex:1;height:5px;border-radius:99px;background:rgba(255,255,255,.09);overflow:hidden}
+.q-prog i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#4fe8b4,#2fc9f2);transition:width .45s cubic-bezier(.22,.9,.28,1)}
+.q-count{font-family:var(--fe);font-size:12px;color:var(--ink-3);flex:0 0 auto}
+.q-stem{font-size:16px;font-weight:600;line-height:1.5;margin-bottom:4px}
+.q-stem .en{font-size:16px;display:inline}
+.q-sub{font-size:12px;color:var(--ink-3);margin-bottom:16px}
+.opt{
+  display:flex;align-items:flex-start;gap:11px;width:100%;text-align:right;
+  padding:13px 14px;border-radius:14px;margin-bottom:9px;
+  background:rgba(255,255,255,.045);border:1px solid var(--line);
+  transition:all .18s ease;
+}
+.opt:active{transform:scale(.994)}
+.opt .k{
+  flex:0 0 25px;height:25px;border-radius:8px;display:grid;place-items:center;
+  font-family:var(--fe);font-size:11.5px;font-weight:700;color:var(--ink-3);
+  background:rgba(255,255,255,.07);border:1px solid var(--line);
+}
+.opt .t{flex:1;min-width:0;font-size:14px;line-height:1.55}
+.opt .t .en{font-size:14px}
+.opt.good{border-color:rgba(56,224,168,.55);background:rgba(56,224,168,.10)}
+.opt.good .k{background:var(--acc);color:#04140f;border-color:transparent}
+.opt.bad{border-color:rgba(255,107,107,.5);background:rgba(255,107,107,.09)}
+.opt.bad .k{background:var(--bad);color:#1a0505;border-color:transparent}
+.opt.dim{opacity:.55}
+.opt[disabled]{pointer-events:none}
+.fb{margin-top:6px;padding:15px;border-radius:16px;border:1px solid var(--line);background:rgba(255,255,255,.045);animation:rise .3s ease}
+.fb.ok{border-color:rgba(56,224,168,.4);background:rgba(56,224,168,.07)}
+.fb.no{border-color:rgba(255,107,107,.35);background:rgba(255,107,107,.06)}
+.fb h4{font-size:14px;display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.fb .why{font-size:13.3px;color:var(--ink-2);line-height:1.7}
+.fb .why .en{font-size:13.3px}
+.fb ul{margin:10px 0 0;padding:0 18px 0 0;list-style:none}
+.fb li{font-size:12.8px;color:var(--ink-3);line-height:1.65;margin-bottom:6px;position:relative;padding-right:16px}
+.fb li::before{content:"✕";position:absolute;right:0;top:0;color:var(--bad);font-size:11px}
+.fb li .en{font-size:12.8px}
+.fb-actions{display:flex;gap:9px;margin-top:13px;flex-wrap:wrap}
+@keyframes rise{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+
+/* ---------- badges ---------- */
+.badges{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
+.badge{
+  text-align:center;padding:11px 6px;border-radius:14px;
+  background:rgba(255,255,255,.035);border:1px solid var(--line);
+  opacity:.4;transition:all .3s ease;
+}
+.badge.got{opacity:1;background:linear-gradient(160deg,rgba(56,224,168,.14),rgba(67,182,247,.06));border-color:rgba(56,224,168,.3)}
+.badge .em{font-size:20px;line-height:1}
+.badge span{display:block;font-size:9.5px;color:var(--ink-3);margin-top:5px;line-height:1.3}
+
+/* ---------- sources ---------- */
+.src{padding:15px;border-radius:15px;background:rgba(255,255,255,.04);border:1px solid var(--line);margin-bottom:10px}
+.src h4{font-size:13.8px;margin-bottom:5px}
+.src p{font-size:12.8px;color:var(--ink-2);line-height:1.65}
+.src .u{font-family:var(--fe);font-size:11.5px;word-break:break-all;margin-top:8px;display:block;direction:ltr;text-align:left;color:var(--acc-2)}
+.verif{display:inline-flex;align-items:center;gap:6px;font-size:11px;padding:3px 9px;border-radius:99px;margin-bottom:8px}
+.verif.ok{color:var(--acc);background:rgba(56,224,168,.1);border:1px solid rgba(56,224,168,.25)}
+.verif.no{color:var(--warn);background:rgba(255,180,84,.1);border:1px solid rgba(255,180,84,.25)}
+
+/* ---------- tabbar ---------- */
+.tabbar{
+  position:fixed;left:0;right:0;bottom:0;z-index:45;
+  display:flex;justify-content:space-around;align-items:center;
+  padding:7px 6px calc(7px + var(--safe));
+  background:linear-gradient(180deg,rgba(8,16,23,.72),rgba(6,12,18,.96));
+  backdrop-filter:blur(26px) saturate(160%);
+  -webkit-backdrop-filter:blur(26px) saturate(160%);
+  border-top:1px solid var(--line);
+}
+.tab{
+  flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;
+  padding:6px 2px;border-radius:12px;color:var(--ink-3);
+  transition:color .2s ease,transform .16s ease;
+}
+.tab:active{transform:scale(.94)}
+.tab.on{color:var(--acc)}
+.tab span{font-size:10px;font-weight:600}
+.tab .ic{width:22px;height:22px}
+
+/* ---------- misc ---------- */
+.fade{animation:fade .34s ease both}
+@keyframes fade{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:none}}
+.row{display:flex;gap:9px;align-items:center}
+.between{justify-content:space-between}
+.muted{color:var(--ink-3);font-size:12.5px}
+.center{text-align:center}
+.mt8{margin-top:8px}.mt12{margin-top:12px}.mt16{margin-top:16px}.mt24{margin-top:24px}
+.empty{text-align:center;padding:34px 16px;color:var(--ink-3);font-size:13.5px}
+.toast{
+  position:fixed;left:50%;bottom:calc(86px + var(--safe));transform:translate(-50%,14px);
+  background:rgba(20,34,44,.96);border:1px solid var(--line-2);color:var(--ink);
+  padding:11px 17px;border-radius:13px;font-size:13px;z-index:80;
+  opacity:0;pointer-events:none;transition:all .3s ease;backdrop-filter:blur(14px);
+  box-shadow:0 14px 30px -12px rgba(0,0,0,.8);max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(min-width:620px){
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .hero h1{font-size:36px}
+  .badges{grid-template-columns:repeat(4,1fr)}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="grad" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#4fe8b4"/><stop offset="100%" stop-color="#2fc9f2"/>
+</linearGradient>
+</defs></svg>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-mark">5</div>
+    <div class="brand-txt">
+      <div class="brand-en">The Greenhouse Effect</div>
+      <div class="brand-ar">الوحدة ٥ · تانية بكالوريا</div>
+    </div>
+  </div>
+  <div class="row">
+    <button class="icon-btn" id="soundBtn" aria-label="الصوت" title="قراءة الكلمات بصوت">
+      <svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="app" class="wrap"></main>
+
+<nav class="tabbar" id="tabbar">
+  <button class="tab" data-view="home">
+    <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg>
+    <span>الرئيسية</span>
+  </button>
+  <button class="tab" data-view="vocab">
+    <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2 2 0 0 1 6 3.5h5v17H6a2 2 0 0 1-2-2v-13Z"/><path d="M20 5.5a2 2 0 0 0-2-2h-5v17h5a2 2 0 0 0 2-2v-13Z"/></svg>
+    <span>الكلمات</span>
+  </button>
+  <button class="tab" data-view="lessons">
+    <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5A2.5 2.5 0 0 1 5.5 4H11v16H5.5A2.5 2.5 0 0 1 3 17.5v-11Z"/><path d="M21 6.5A2.5 2.5 0 0 0 18.5 4H13v16h5.5A2.5 2.5 0 0 0 21 17.5v-11Z"/></svg>
+    <span>الدروس</span>
+  </button>
+  <button class="tab" data-view="quiz">
+    <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg>
+    <span>تمرين</span>
+  </button>
+  <button class="tab" data-view="sources">
+    <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5a2 2 0 0 1 2-2h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M14 3v6h6"/><path d="M8 13h8M8 17h5"/></svg>
+    <span>المصادر</span>
+  </button>
+</nav>
+
+<div class="sheet-mask" id="mask"></div>
+<div class="sheet" id="sheet" aria-modal="true" role="dialog"></div>
+<div class="toast" id="toast"></div>
+
+<script>
+/* ============================================================
+   VOCABULARY DATA
+   src:  book  = كلمة من تمرين مفردات الكتاب (معناها الإنجليزي منقول من الكتاب)
+         text  = كلمة أساسية من نصوص الوحدة
+         audio = كلمة من صندوق كلمات البودكاست
+         extra = إضافة للفهم (مش في الكتاب)
+   ============================================================ */
+const VOCAB = [
+/* ---------- Concept: Climate (5.1) ---------- */
+{id:"v01",g:"climate",src:"book",w:"alarming rate",ar:"معدّل مقلق",ipa:"/əˈlɑːmɪŋ reɪt/",
+ def:"a speed or level that causes worry because it is increasing quickly",
+ exp:"سرعة حاجة بتحصل بشكل يخوّف، مش طبيعي خالص. مش ألم هنا، المقصود إن الرقم بيتحرّك بسرعة تخضّ.",
+ ex:"In the Arctic, ice sheets are melting at an alarming rate.",exAr:"في القطب الشمالي، الصفائح الجليدية بتدوب بمعدّل مقلق.",
+ syn:["worrying speed","frightening pace"],ant:["steady pace","slow rate"],
+ coll:["at an alarming rate","rise at an alarming rate","increase at an alarming rate"],
+ fam:"alarm (n/v) · alarmed (adj) · alarming (adj) · alarmingly (adv)",
+ hook:"تخيّل جرس إنذار (alarm) بيضرب لأن الرقم بيطلع بسرعة. أي حاجة «at an alarming rate» يعني إنها بتجري بسرعة تخوّف."},
+
+{id:"v02",g:"climate",src:"book",w:"hurricanes",ar:"أعاصير",ipa:"/ˈhʌrɪkənz/",
+ def:"very strong storms with powerful winds",
+ exp:"عاصفة عنيفة برياح شديدة، بتحصل فوق المحيطات الدافية. الكتاب بيذكرها مع wildfires و droughts و floods كأمثلة على extreme weather.",
+ ex:"Because of rising temperatures, hurricanes, wildfires, droughts and floods are occurring with greater intensity.",exAr:"بسبب ارتفاع الحرارة، الأعاصير والحرائق والجفاف والفيضانات بتحصل بشدّة أكبر.",
+ syn:["storms","cyclones","typhoons"],ant:[],
+ coll:["a powerful hurricane","hurricane season","be hit by a hurricane"],
+ fam:"hurricane (n) · hurricane-force winds",
+ hook:"في أمريكا بيسموها hurricane، وفي آسيا typhoon، وفي المحيط الهندي cyclone. نفس الحاجة بأسماء مختلفة."},
+
+{id:"v03",g:"climate",src:"book",w:"intensity",ar:"شدّة",ipa:"/ɪnˈtensəti/",
+ def:"the strength or degree of something",
+ exp:"مقدار القوة. لو العاصفة شديدة يبقى الـ intensity عالية. في الامتحان بيتسأل عليها كسؤال «الكلمة اللي معناها strength».",
+ ex:"Extreme weather events are becoming more frequent and more severe, occurring with greater intensity.",exAr:"أحداث الطقس المتطرّفة بقت أكتر تكرارًا وأشدّ عنفًا.",
+ syn:["strength","force","severity"],ant:["weakness","mildness"],
+ coll:["with great intensity","the intensity of the storm","an increase in intensity"],
+ fam:"intense (adj) · intensely (adv) · intensify (v) · intensification (n)",
+ hook:"زي «كثافة» الضوء: لمبة عادية ولمبة قوية. intense = مركّز وشديد. intensify = بيزيد الشدّة."},
+
+{id:"v04",g:"climate",src:"book",w:"biodiversity",ar:"التنوّع البيولوجي",ipa:"/ˌbaɪəʊdaɪˈvɜːsəti/",
+ def:"the variety of plant and animal life",
+ exp:"اختلاف أنواع النباتات والحيوانات في مكان واحد. كل ما الأنواع أكتر، التنوّع أكبر، والنظام البيئي أقوى. الكلمة بتتكوّن من bio (حياة) + diversity (تنوّع).",
+ ex:"Biodiversity is also under serious threat.",exAr:"التنوّع البيولوجي كذلك تحت تهديد خطير.",
+ syn:["biological variety","ecological variety"],ant:["monoculture","uniformity"],
+ coll:["loss of biodiversity","protect biodiversity","rich biodiversity"],
+ fam:"diverse (adj) · diversity (n) · diversify (v)",
+ hook:"bio + diversity = تنوّع الحياة. لو عرفت تقسيم الكلمة مش هتنساها."},
+
+{id:"v05",g:"climate",src:"book",w:"acidification",ar:"التحمّض",ipa:"/əˌsɪdɪfɪˈkeɪʃn/",
+ def:"the process of becoming more acidic",
+ exp:"البحر بيبقى حامضي أكتر لأن CO2 بيدوب فيه، وده بيقتل الشعاب المرجانية. لاحظ إن -ification معناها «عملية التحوّل لـ».",
+ ex:"Coral reefs are dying due to ocean warming and acidification.",exAr:"الشعاب المرجانية بتموت بسبب دفء المحيط والتحمّض.",
+ syn:["becoming more acidic"],ant:["neutralisation"],
+ coll:["ocean acidification","acidification of the oceans"],
+ fam:"acid (n/adj) · acidic (adj) · acidify (v)",
+ hook:"acid = حمض. acidification = العملية نفسها. في الوحدة الكلمة دايمًا جنب ocean warming."},
+
+{id:"v06",g:"climate",src:"book",w:"bleaching",ar:"الابيضاض",ipa:"/ˈbliːtʃɪŋ/",
+ def:"the process of losing color",
+ exp:"الشعاب المرجانية بتفقد لونها وتبقى بيضاء، وده مش جمال بس: معناه إنها بتموت. bleaching من bleach (مادة التبييض).",
+ ex:"The Great Barrier Reef has experienced mass bleaching events repeatedly in recent years.",exAr:"الحاجز المرجاني العظيم تعرّض لموجات ابيضاض جماعية متكرّرة في السنين الأخيرة.",
+ syn:["loss of colour","fading"],ant:["colouring"],
+ coll:["coral bleaching","mass bleaching","a bleaching event"],
+ fam:"bleach (n/v) · bleached (adj)",
+ hook:"في البيت بنستخدم الكلور (bleach) لتبييض الهدوم. المرجان بيتعمله نفس الحاجة لكن في البحر، وده علامة موت."},
+
+{id:"v07",g:"climate",src:"book",w:"fertile",ar:"خصب",ipa:"/ˈfɜːtaɪl/",
+ def:"able to produce many plants or crops",
+ exp:"أرض خصبة يعني بتطلّع زرع كتير. الكلمة دي بتيجي في الكتاب في مقابلة واضحة مع arid (جاف)، والسؤال بيحبّ يقارن بينهم.",
+ ex:"Regions that were once fertile are becoming increasingly dry.",exAr:"مناطق كانت زمان خصبة بقت تجف أكتر وأكتر.",
+ syn:["productive","rich (soil)","fruitful"],ant:["barren","arid","infertile"],
+ coll:["fertile land","fertile soil","the fertile Nile Valley"],
+ fam:"fertility (n) · fertilise (v) · fertiliser (n) · infertile (adj)",
+ hook:"وادي النيل fertile، والصحرا barren. اربط الكلمة بمصر: الأرض الخصبة جنب النيل."},
+
+{id:"v08",g:"climate",src:"book",w:"consensus",ar:"إجماع",ipa:"/kənˈsensəs/",
+ def:"general agreement among a group of people",
+ exp:"لما كل العلماء أو كل الناس يتفقوا على نفس الرأي. النص بيقول the scientific consensus is clear، يعني مفيش خلاف بين العلماء.",
+ ex:"The scientific consensus is clear: the results of passing 1.5°C could be disastrous.",exAr:"الإجماع العلمي واضح: نتائج تجاوز 1.5 درجة ممكن تكون كارثية.",
+ syn:["agreement","common view","general consent"],ant:["disagreement","dispute","controversy"],
+ coll:["reach a consensus","scientific consensus","a broad consensus"],
+ fam:"consensual (adj) · consent (n/v)",
+ hook:"con = مع، sens = إحساس/رأي. الكل مع نفس الرأي = consensus."},
+
+{id:"v09",g:"climate",src:"book",w:"fraction",ar:"جزء ضئيل",ipa:"/ˈfrækʃn/",
+ def:"a small part or amount of something",
+ exp:"جزء صغير جدًا من حاجة. في آخر فقرة من النص: Every fraction of a degree matters، يعني نص درجة كمان بتفرق.",
+ ex:"Every fraction of a degree matters.",exAr:"كل جزء ضئيل من الدرجة بيفرق.",
+ syn:["portion","fragment","bit"],ant:["whole","total"],
+ coll:["a fraction of a degree","a small fraction","a fraction of the cost"],
+ fam:"fractional (adj)",
+ hook:"في الرياضة fraction = كسر (½). والكسر دايمًا جزء من حاجة أكبر."},
+
+{id:"v10",g:"climate",src:"text",w:"greenhouse effect",ar:"تأثير الصوبة (الاحتباس الحراري)",ipa:"/ˈɡriːnhaʊs ɪˈfekt/",
+ def:"solar radiation enters the atmosphere, heat is trapped by CO₂ and other gases, raising global temperatures",
+ exp:"أشعة الشمس تدخل الغلاف الجوي، والحرارة تتحبس جوه بفعل CO₂ والغازات التانية، فالأرض تسخن. تخيّل صوبة زرع: الضوء يدخل، الحرارة متخرجش. (التعريف ده هو تعريف هامش الكتاب نفسه ص143).",
+ ex:"These emissions create what is known as the 'greenhouse effect', which traps heat and raises global temperatures.",exAr:"الانبعاثات دي بتعمل اللي بنسميه «تأثير الصوبة»، اللي بيحبس الحرارة ويرفع حرارة الأرض.",
+ syn:["global warming mechanism","heat trapping"],ant:["cooling effect"],
+ coll:["the greenhouse effect","greenhouse gases","trap heat"],
+ fam:"greenhouse (n)",
+ hook:"greenhouse = صوبة زرع. نفس الفكرة بالحرف: ضوء يدخل، حرارة تتحبس. مفيش أسهل من كده."},
+
+{id:"v11",g:"climate",src:"text",w:"fossil fuels",ar:"الوقود الأحفوري",ipa:"/ˈfɒsl fjuːəlz/",
+ def:"coal, oil and natural gas",
+ exp:"فحم وبترول وغاز طبيعي، اتكوّنوا تحت الأرض من بقايا كائنات حيّة على ملايين السنين، وحرقهم هو المصدر الأساسي لـ CO₂. الكتاب بيعدّدهم بالاسم في ص143.",
+ ex:"Since the Industrial Revolution, the burning of fossil fuels — coal, oil and natural gas — has released billions of tons of CO₂.",exAr:"من الثورة الصناعية، حرق الوقود الأحفوري — فحم وبترول وغاز — طلّع مليارات الأطنان من CO₂.",
+ syn:["coal, oil and gas"],ant:["renewable energy"],
+ coll:["burn fossil fuels","fossil fuel emissions","phase out fossil fuels"],
+ fam:"fossil (n/adj)",
+ hook:"fossil = حفرية. وقود جاي من كائنات ميتة من ملايين السنين. اربط fossil بالديناصورات."},
+
+{id:"v12",g:"climate",src:"text",w:"carbon emissions",ar:"انبعاثات الكربون",ipa:"/ˈkɑːbən ɪˈmɪʃnz/",
+ def:"carbon dioxide released into the air, mainly by burning fuels",
+ exp:"ثاني أكسيد الكربون اللي بيطلع في الهوا. كل ما الانبعاثات تقل، تأثير الصوبة يقل.",
+ ex:"Carbon emissions must fall quickly if temperatures are to stay below 1.5°C.",exAr:"انبعاثات الكربون لازم تقل بسرعة لو عايزين الحرارة تفضل تحت 1.5 درجة.",
+ syn:["CO₂ emissions","carbon output"],ant:["carbon absorption","carbon sink"],
+ coll:["cut carbon emissions","reduce carbon emissions","net-zero emissions"],
+ fam:"emit (v) · emission (n) · emitter (n)",
+ hook:"emit = يطلع. emission = الطلعة نفسها. carbon emissions = الكربون الطالع."},
+
+{id:"v13",g:"climate",src:"text",w:"glacier",ar:"نهر جليدي / كتلة جليد",ipa:"/ˈɡlæsiə/",
+ def:"a very large mass of ice that moves slowly down a valley",
+ exp:"كتلة جليد ضخمة بتتحرك ببطء في الوادي. بقت بتصغر بسبب الحرارة، ولما تدوب منسوب البحر بيطلع.",
+ ex:"Glaciers that have existed for thousands of years are getting smaller.",exAr:"أنهار جليدية موجودة من آلاف السنين بقت بتصغر.",
+ syn:["ice mass","ice sheet (larger)"],ant:[],
+ coll:["melting glaciers","glacial melt","a glacier retreats"],
+ fam:"glacial (adj) · glaciation (n)",
+ hook:"glacier من glacial = جليدي. فيلم Ice Age كله جليد، ده نفس العالم."},
+
+{id:"v14",g:"climate",src:"text",w:"drought",ar:"جفاف",ipa:"/draʊt/",
+ def:"a long period of time with little or no rain",
+ exp:"فترة طويلة من غير مطر، الأرض تنشف والزرع يموت. انتبه للنطق: draʊt — الـ gh مش بتتنطق خالص.",
+ ex:"Hurricanes, wildfires, droughts and floods are becoming more frequent.",exAr:"الأعاصير والحرائق والجفاف والفيضانات بقت أكتر تكرارًا.",
+ syn:["dry spell","water shortage"],ant:["flood","heavy rainfall"],
+ coll:["a severe drought","drought conditions","a prolonged drought"],
+ fam:"dry (adj) · dryness (n)",
+ hook:"drought نطقها زي «دراوت». فكّر في درج مفتوح في الشمس من غير ميّة."},
+
+{id:"v15",g:"climate",src:"text",w:"habitat",ar:"الموطن الطبيعي / البيئة",ipa:"/ˈhæbɪtæt/",
+ def:"the natural home of a plant or an animal",
+ exp:"المكان اللي بيعيش فيه الكائن. لما الـ habitat يتحرك أو يتغيّر بسبب الحرارة، الأنواع بتتعب في التأقلم.",
+ ex:"Since habitats shift and temperatures change, countless species struggle to adapt.",exAr:"بما إن المواطن الطبيعية بتتحرك والحرارة بتتغيّر، أنواع لا تُعد بتتعب في التأقلم.",
+ syn:["natural home","environment"],ant:[],
+ coll:["natural habitat","habitat loss","habitat destruction"],
+ fam:"inhabit (v) · inhabitant (n) · habitable (adj)",
+ hook:"habitat من habit (مكان معتاد). هو المكان اللي الكائن «متعوّد» يعيش فيه."},
+
+{id:"v16",g:"climate",src:"text",w:"species",ar:"أنواع / فصيلة",ipa:"/ˈspiːʃiːz/",
+ def:"a group of animals or plants of the same kind",
+ exp:"نوع من الكائنات. نقطة امتحان: الكلمة زي ما هي في المفرد والجمع — a species / many species، مفيش speices أو specieses.",
+ ex:"Countless species struggle to adapt to the changing climate.",exAr:"أنواع لا تُعد بتتعب في التأقلم مع المناخ المتغيّر.",
+ syn:["kind","type","breed"],ant:[],
+ coll:["endangered species","a species of bird","protect a species"],
+ fam:"species (n) — singular and plural are the same",
+ hook:"زي sheep و fish: المفرد والجمع نفس الشكل. species كمان."},
+
+{id:"v17",g:"climate",src:"text",w:"extinction",ar:"انقراض",ipa:"/ɪkˈstɪŋkʃn/",
+ def:"the death of all members of a species, so none are left",
+ exp:"لما نوع كامل يختفي من الأرض خلاص. النص بيقول إن نشاط الإنسان أدّى لسادس انقراض جماعي في تاريخ الأرض.",
+ ex:"Experts warn that human activity has led to the sixth mass extinction event.",exAr:"الخبراء بيحذّروا إن نشاط الإنسان أدّى لسادس حدث انقراض جماعي.",
+ syn:["dying out","disappearance"],ant:["survival","conservation"],
+ coll:["mass extinction","face extinction","on the brink of extinction"],
+ fam:"extinct (adj) · extinguish (v) · extinction (n)",
+ hook:"extinct = منقرض. كلنا عارفين الديناصورات extinct. الاسم extinction."},
+
+{id:"v18",g:"climate",src:"text",w:"arid",ar:"جاف / قاحل",ipa:"/ˈærɪd/",
+ def:"very dry, with little or no rain",
+ exp:"أرض مفيش فيها مطر خالص، عكس fertile. النص بيقول المناطق الخصبة بقت increasingly arid.",
+ ex:"Many fertile regions are becoming increasingly arid.",exAr:"مناطق خصبة كتير بقت تجف أكتر وأكتر.",
+ syn:["dry","parched","barren"],ant:["fertile","wet","humid"],
+ coll:["arid land","an arid climate","arid regions"],
+ fam:"aridity (n)",
+ hook:"شبه كلمة «عريان» من الميّة: أرض عريانة من المطر = arid."},
+
+{id:"v19",g:"climate",src:"text",w:"irreversible",ar:"ما لا رجعة فيه",ipa:"/ˌɪrɪˈvɜːsəbl/",
+ def:"impossible to change back to the way it was",
+ exp:"لو حصل، مش هينفع نرجّعه تاني. النص: النتائج ممكن تكون disastrous and irreversible — كارثية ومش هينفع نصلّحها.",
+ ex:"Above 1.5°C, the results could be disastrous and irreversible.",exAr:"فوق 1.5 درجة، النتايج ممكن تكون كارثية وما لا رجعة فيه.",
+ syn:["permanent","unchangeable","permanent damage"],ant:["reversible","temporary"],
+ coll:["irreversible damage","irreversible change"],
+ fam:"reverse (v/adj) · reversal (n) · reversibly (adv)",
+ hook:"reverse = يرجّع. ir- (نفي) + reversible = مش هينفع يترجّع."},
+
+{id:"v20",g:"climate",src:"text",w:"food security",ar:"الأمن الغذائي",ipa:"/fuːd sɪˈkjʊərəti/",
+ def:"reliable access to enough safe, nutritious food for everyone",
+ exp:"إن الناس تلاقي أكل كفاية وبسعر تقدر عليه. الحرارة وتغيّر المطر بيقللوا المحاصيل، فبيهدّدوا الأمن الغذائي.",
+ ex:"Agriculture and food security are at risk too.",exAr:"الزراعة والأمن الغذائي كذلك في خطر.",
+ syn:["food supply safety","reliable food access"],ant:["food insecurity","hunger"],
+ coll:["threaten food security","food insecurity","improve food security"],
+ fam:"secure (adj) · security (n) · insecure (adj)",
+ hook:"security هنا مش «أمن» بمعنى بوليس، معناها «اطمئنان إن الأكل موجود». زي job security."},
+
+/* ---------- Concept: Energy (5.2) ---------- */
+{id:"v21",g:"energy",src:"audio",w:"renewable",ar:"متجدّد",ipa:"/rɪˈnjuːəbl/",
+ def:"(of energy) from a source that does not run out, such as the sun or the wind",
+ exp:"طاقة متخلصش: شمس، رياح، مياه، حرارة الأرض. عكسها non-renewable زي الفحم والبترول. الكلمة من renew (يتجدّد) + -able (يقبل).",
+ ex:"Renewable energy is transforming how the world powers itself.",exAr:"الطاقة المتجددة بتغيّر طريقة العالم في توليد الكهربا.",
+ syn:["sustainable","clean (energy)"],ant:["non-renewable","fossil"],
+ coll:["renewable energy","renewable sources","a renewable grid"],
+ fam:"renew (v) · renewal (n) · renewable (adj)",
+ hook:"re + new + able = ينفع يتجدّد. الشمس بتتجدّد كل يوم، الفحم لأ."},
+
+{id:"v22",g:"energy",src:"audio",w:"intermittency",ar:"التقطّع / عدم الانتظام",ipa:"/ˌɪntəˈmɪtənsi/",
+ def:"the problem of a power source stopping and starting instead of working all the time",
+ exp:"مشكلة إن الشمس مش بتنوّر بالليل والرياح مش ثابتة، فالكهربا بتتقطع. دي أهم كلمة في البودكاست: الكتاب بيقول أكبر تحدي هو الـ intermittency، وحلّها تخزين البطاريات.",
+ ex:"The biggest challenge remains the intermittency of renewable energy.",exAr:"أكبر تحدي فضل هو تقطّع الطاقة المتجددة.",
+ syn:["irregularity","unreliability"],ant:["constancy","reliability"],
+ coll:["solve intermittency","grid intermittency","the problem of intermittency"],
+ fam:"intermittent (adj) · intermittently (adv)",
+ hook:"inter = بين، mitt = يبعت. حاجة بتيجي على فترات متقطّعة = intermittent. زي نت الموبايل اللي بيقطع."},
+
+{id:"v23",g:"energy",src:"audio",w:"battery storage",ar:"تخزين البطاريات",ipa:"/ˈbætəri ˈstɔːrɪdʒ/",
+ def:"keeping electricity in batteries so it can be used later",
+ exp:"بنخزّن الكهربا في بطاريات وقت الشمس بتنوّر، ونستخدمها بالليل أو وقت ما الرياح تهدى. الكتاب بيقول إن التقدّم في تخزين البطاريات بيحل مشكلة التقطّع بسرعة.",
+ ex:"Advances in battery storage are rapidly solving this problem.",exAr:"التقدّم في تخزين البطاريات بيحل المشكلة دي بسرعة.",
+ syn:["energy storage","power storage"],ant:[],
+ coll:["battery storage technology","advances in battery storage"],
+ fam:"store (v) · storage (n)",
+ hook:"بطارية موبايلك بتخزّن كهربا. نفس الفكرة بس على مستوى شبكة كهربا بلد."},
+
+{id:"v24",g:"energy",src:"audio",w:"investment",ar:"استثمار",ipa:"/ɪnˈvestmənt/",
+ def:"money put into a project or company to make it work or grow",
+ exp:"فلوس بتتحط في مشروع عشان يكبر. في البودكاست: with the right investment from governments and businesses — يعني الحكومات والشركات لازم يصرفوا.",
+ ex:"With the right investment from governments and businesses, a fully renewable grid is achievable.",exAr:"بالاستثمار الصح من الحكومات والشركات، شبكة كهربا متجددة بالكامل ممكنة.",
+ syn:["funding","funding input","capital"],ant:["divestment"],
+ coll:["private investment","attract investment","investment in clean energy"],
+ fam:"invest (v) · investor (n)",
+ hook:"invest = تحط فلوس في حاجة ترجعلك أكتر. المستثمر = investor."},
+
+{id:"v25",g:"energy",src:"audio",w:"economic",ar:"اقتصادي",ipa:"/ˌiːkəˈnɒmɪk/",
+ def:"connected with money, jobs, trade and business",
+ exp:"متعلّق بالاقتصاد والفلوس والشغل. في البودكاست: التحوّل مابقاش environmental بس لكن economic — يعني بقى مربح كمان. خد بالك من الفرق: economical = رخيص/موفّر، economic = اقتصادي.",
+ ex:"The move away from fossil fuels is no longer just an environmental choice but an economic one.",exAr:"التحوّل بعيدًا عن الوقود الأحفوري مابقاش اختيار بيئي بس، لكن اقتصادي كمان.",
+ syn:["financial","commercial"],ant:["environmental (in this contrast)"],
+ coll:["economic growth","economic benefit","an economic choice"],
+ fam:"economy (n) · economics (n) · economical (adj = cheap) · economically (adv)",
+ hook:"economy = اقتصاد البلد. economic = اقتصادي. economical = يوفّر فلوس. الكتاب بيستخدم economic."},
+
+{id:"v26",g:"energy",src:"audio",w:"achievable",ar:"ممكن تحقيقه",ipa:"/əˈtʃiːvəbl/",
+ def:"possible to achieve, if you work for it",
+ exp:"حاجة ينفع نوصلها لو عملنا الخطوات. البودكاست بينتهي بجملة: a fully renewable grid is achievable within our lifetime — يعني في حياتنا.",
+ ex:"A fully renewable grid is achievable within our lifetime.",exAr:"شبكة كهربا متجددة بالكامل ممكنة في حياتنا.",
+ syn:["attainable","feasible","realistic"],ant:["impossible","unattainable","unrealistic"],
+ coll:["an achievable goal","an achievable target"],
+ fam:"achieve (v) · achievement (n)",
+ hook:"achieve = يحقّق. + able = ينفع يتحقّق. الحلم achievable يعني مش خيال."},
+
+{id:"v27",g:"energy",src:"text",w:"photovoltaic panel",ar:"لوح كهروضوئي (لوح شمسي)",ipa:"/ˌfəʊtəʊvɒlˈteɪɪk/",
+ def:"a panel that turns sunlight directly into electricity",
+ exp:"اللوح الشمسي اللي بيحوّل ضوء الشمس لكهربا على طول. في جدول الكتاب ص150: photovoltaic panels convert sunlight into electricity.",
+ ex:"Photovoltaic panels convert sunlight into electricity.",exAr:"الألواح الكهروضوئية بتحوّل ضوء الشمس لكهربا.",
+ syn:["solar panel","PV panel"],ant:[],
+ coll:["solar photovoltaic panels","rooftop photovoltaic panels"],
+ fam:"photovoltaic (adj) · solar (adj)",
+ hook:"photo = ضوء، voltaic = كهربا (من اسم فولتا). ضوء + كهربا في كلمة واحدة."},
+
+{id:"v28",g:"energy",src:"text",w:"turbine",ar:"توربين / عنفة",ipa:"/ˈtɜːbaɪn/",
+ def:"a machine with blades that spin to produce power",
+ exp:"آلة بريش بتلف بفعل الرياح أو المية أو البخار، فتولّد كهربا. في جدول الكتاب: wind turbines harness the kinetic energy of wind.",
+ ex:"Wind turbines harness the kinetic energy of wind.",exAr:"توربينات الرياح بتستغل الطاقة الحركية للرياح.",
+ syn:["rotor machine"],ant:[],
+ coll:["wind turbine","a turbine blade","hydro turbines"],
+ fam:"turbine (n) · turbo (prefix)",
+ hook:"مروحة كبيرة بتلف. كل مروحة سقف عندها نفس فكرة التوربين."},
+
+{id:"v29",g:"energy",src:"text",w:"offshore wind farm",ar:"مزرعة رياح بحرية",ipa:"/ˌɒfˈʃɔː wɪnd fɑːm/",
+ def:"a group of wind turbines built in the sea, away from the coast",
+ exp:"مجموعة توربينات مبنية في البحر. الكتاب بيقول إنها بتدّي كهربا نظيفة ثابتة (consistent) لأن الرياح في البحر أقوى وأثبت.",
+ ex:"Offshore wind farms provide consistent clean power.",exAr:"مزارع الرياح البحرية بتدّي كهربا نظيفة ثابتة.",
+ syn:["sea-based wind farm"],ant:["onshore wind farm"],
+ coll:["offshore wind farm","offshore turbines"],
+ fam:"shore (n) · offshore (adj/adv) · onshore (adj)",
+ hook:"off + shore = بعيد عن الشط. في البحر."},
+
+{id:"v30",g:"energy",src:"text",w:"grid",ar:"شبكة الكهربا",ipa:"/ɡrɪd/",
+ def:"the network of wires and stations that carries electricity to homes",
+ exp:"شبكة الكهربا القومية اللي بتوصّل النور للبيوت. عبارة a fully renewable grid معناها الشبكة كلها بقت من مصادر متجددة.",
+ ex:"A fully renewable grid is achievable within our lifetime.",exAr:"شبكة كهربا متجددة بالكامل ممكنة في حياتنا.",
+ syn:["power network","electricity network"],ant:[],
+ coll:["the national grid","connect to the grid","a renewable grid"],
+ fam:"grid (n)",
+ hook:"grid = شبكة مربعات (زي ورق المربعات). الكهربا ماشية في شبكة زيها."},
+
+{id:"v31",g:"energy",src:"text",w:"carbon footprint",ar:"البصمة الكربونية",ipa:"/ˈkɑːbən ˈfʊtprɪnt/",
+ def:"the amount of CO₂ that your actions produce",
+ exp:"مقدار الكربون اللي بتسيبه انت شخصيًا من مواصلات وكهربا وأكل. في جدول الكتاب: geothermal له carbon footprint منخفض جدًا.",
+ ex:"Geothermal energy has a very low carbon footprint.",exAr:"الطاقة الحرارية الأرضية بصمتها الكربونية منخفضة جدًا.",
+ syn:["CO₂ impact","emissions footprint"],ant:[],
+ coll:["reduce your carbon footprint","a low carbon footprint"],
+ fam:"footprint (n)",
+ hook:"بصمة رجلك بتسيب أثر على الأرض. كل تصرّف بتعمله بيسيب «بصمة» كربون."},
+
+{id:"v32",g:"energy",src:"text",w:"flagship",ar:"رائد / المشروع الأهم",ipa:"/ˈflæɡʃɪp/",
+ def:"the most important or best-known project of a group or country",
+ exp:"أهم مشروع في مجموعة، واللي بيتعمل عليه الدعاية. بنبان هو flagship مشروع مصر في الطاقة الشمسية.",
+ ex:"Benban Solar Park — Egypt's flagship clean energy project.",exAr:"محطة بنبان الشمسية — مشروع مصر الرائد في الطاقة النظيفة.",
+ syn:["leading","showcase","premier"],ant:["secondary","minor"],
+ coll:["a flagship project","a flagship programme"],
+ fam:"flag (n) · flagship (n)",
+ hook:"flagship = السفينة اللي بترفع علم الأسطول. يعني أهم واحدة فيهم."},
+
+/* ---------- Concept: Egypt (5.3) ---------- */
+{id:"v33",g:"egypt",src:"book",w:"awareness",ar:"الوعي",ipa:"/əˈweənəs/",
+ def:"the state of knowing about and understanding a particular issue",
+ exp:"إن الناس تعرف وتفهم المشكلة. مبادرة Go Green هدفها raise awareness — ترفع وعي المواطنين.",
+ ex:"The 'Go Green' initiative aims to raise awareness among citizens.",exAr:"مبادرة «Go Green» هدفها ترفع وعي المواطنين.",
+ syn:["consciousness","understanding","knowledge"],ant:["ignorance","unawareness"],
+ coll:["raise awareness","public awareness","environmental awareness"],
+ fam:"aware (adj) · unaware (adj) · awareness (n)",
+ hook:"aware = واعي. awareness = الوعي نفسه. الحملات دايمًا raise awareness."},
+
+{id:"v34",g:"egypt",src:"book",w:"sustainability",ar:"الاستدامة",ipa:"/səˌsteɪnəˈbɪləti/",
+ def:"the ability to meet present needs without harming future generations",
+ exp:"ناخد احتياجنا النهارده من غير ما نضرّ ولادنا بكرة. تعريف الكتاب نفسه — احفظه لأنه بيتكرر في أسئلة المفردات.",
+ ex:"Success depends on both government action and a culture of sustainability.",exAr:"النجاح بيعتمد على عمل الحكومة وعلى ثقافة الاستدامة.",
+ syn:["viability","durability"],ant:["wastefulness","unsustainability"],
+ coll:["environmental sustainability","sustainable development"],
+ fam:"sustain (v) · sustainable (adj) · sustainably (adv)",
+ hook:"sustain = يمسك/يستمر. حاجة sustainable بتفضل شغّالة من غير ما تخلّص الموارد."},
+
+{id:"v35",g:"egypt",src:"book",w:"initiative",ar:"مبادرة",ipa:"/ɪˈnɪʃətɪv/",
+ def:"a plan or programme introduced to achieve a specific goal",
+ exp:"خطة أو برنامج بيتعمل عشان هدف معيّن. زي المبادرة الوطنية Go Green.",
+ ex:"The national 'Go Green' initiative encourages people to reduce plastic use.",exAr:"المبادرة الوطنية «Go Green» بتشجّع الناس تقلل استخدام البلاستيك.",
+ syn:["scheme","programme","drive"],ant:[],
+ coll:["launch an initiative","a national initiative","a recycling initiative"],
+ fam:"initiate (v) · initiation (n) · initial (adj)",
+ hook:"initiative من initiate = يبدأ. أي مبادرة هي «بداية» بيعملها حد."},
+
+{id:"v36",g:"egypt",src:"book",w:"recycling",ar:"إعادة التدوير",ipa:"/ˌriːˈsaɪklɪŋ/",
+ def:"the process of converting waste materials into new, reusable products",
+ exp:"بتحوّل الزبالة لمنتجات جديدة. برنامج المدن الخضراء فيه مشاريع waste recycling.",
+ ex:"Recycling projects are supported by new laws and programmes.",exAr:"مشاريع إعادة التدوير مدعومة بقوانين وبرامج جديدة.",
+ syn:["reuse","reprocessing"],ant:["dumping","landfill disposal"],
+ coll:["waste recycling","recycling bins","e-waste recycling"],
+ fam:"recycle (v) · recyclable (adj) · recycler (n)",
+ hook:"re + cycle = يرجع الدورة تاني. الزجاجة ترجع زجاجة."},
+
+{id:"v37",g:"egypt",src:"book",w:"emissions",ar:"انبعاثات",ipa:"/ɪˈmɪʃnz/",
+ def:"gases released into the atmosphere, especially those causing pollution",
+ exp:"الغازات اللي بتطلع في الهوا، وأشهرها CO₂. لاحظ إن الكلمة غالبًا بتيجي جمع.",
+ ex:"New laws aim to cut emissions from factories.",exAr:"قوانين جديدة هدفها تقليل الانبعاثات من المصانع.",
+ syn:["discharge","pollutants"],ant:["absorption"],
+ coll:["cut emissions","reduce emissions","carbon emissions"],
+ fam:"emit (v) · emitter (n)",
+ hook:"emit = يبعت لبرّة. emissions = الحاجات المبعوتة لبرّة في الهوا."},
+
+{id:"v38",g:"egypt",src:"book",w:"efficiency",ar:"الكفاءة",ipa:"/ɪˈfɪʃnsi/",
+ def:"the ability to perform a task with minimum waste of time and resources",
+ exp:"تعمل نفس الشغل بأقل طاقة وأقل فلوس. برنامج المدن الخضراء فيه energy efficiency in buildings.",
+ ex:"The Green Cities Programme includes energy efficiency in buildings.",exAr:"برنامج المدن الخضراء بيشمل كفاءة الطاقة في المباني.",
+ syn:["effectiveness","productivity"],ant:["waste","inefficiency"],
+ coll:["energy efficiency","improve efficiency","fuel efficiency"],
+ fam:"efficient (adj) · efficiently (adv) · inefficient (adj)",
+ hook:"efficient = شغّال من غير هدر. جهاز موفّر للكهربا = energy efficient."},
+
+{id:"v39",g:"egypt",src:"text",w:"e-waste",ar:"المخلفات الإلكترونية",ipa:"/ˈiː weɪst/",
+ def:"thrown-away phones, computers and other electronic equipment",
+ exp:"موبايلات وكمبيوترات قديمة بتترمي، وفيها معادن ومواد خطرة، فمحتاجة قوانين وبرامج لإدارتها بأمان.",
+ ex:"New laws and programmes help manage electronic waste safely.",exAr:"قوانين وبرامج جديدة بتساعد في إدارة المخلفات الإلكترونية بأمان.",
+ syn:["electronic waste","e-scrap"],ant:[],
+ coll:["manage e-waste","e-waste recycling","municipal e-waste frameworks"],
+ fam:"waste (n/v)",
+ hook:"e = electronic + waste = زبالة. حرف واحد قبل الكلمة بيوفّر وقت."},
+
+{id:"v40",g:"egypt",src:"text",w:"delegates",ar:"مندوبون / مشاركون",ipa:"/ˈdelɪɡəts/",
+ def:"people chosen to represent a group at a meeting or conference",
+ exp:"الناس اللي بيمثلوا مجموعتهم في مؤتمر. في نص 5.4: Ms. Karim reminded the delegates.",
+ ex:"Ms. Karim reminded the delegates that Egypt was specially positioned to lead.",exAr:"الأستاذة كريم فكّرت المندوبين إن مصر في مكانة مميّزة تقود بيها.",
+ syn:["representatives","participants"],ant:[],
+ coll:["conference delegates","a delegate from Luxor"],
+ fam:"delegate (v = يفوّض) · delegation (n)",
+ hook:"delegate كفعل معناها «يفوّض حد يمثلك». الاسم delegates = المفوّضين."},
+
+/* ---------- Concept: Youth action (5.4) ---------- */
+{id:"v41",g:"youth",src:"text",w:"determination",ar:"إصرار / عزيمة",ipa:"/dɪˌtɜːmɪˈneɪʃn/",
+ def:"a strong will to finish a task, even when it is difficult",
+ exp:"إرادة قوية إنك تخلّص الحاجة مهما كانت صعبة. سؤال الفهم في الكتاب بيسأل عن كلمة معناها «a strong will to finish a task» والإجابة determination.",
+ ex:"She had never seen so much determination from young Egyptians.",exAr:"عمرها ما شافت كل ده إصرار من شباب مصريين.",
+ syn:["persistence","resolve","willpower"],ant:["hesitation","weakness","indecision"],
+ coll:["show determination","great determination","determination to succeed"],
+ fam:"determine (v) · determined (adj) · determinedly (adv)",
+ hook:"determined = مصمّم. لو مصمّم على حاجة عندك determination."},
+
+{id:"v42",g:"youth",src:"text",w:"affordable",ar:"في متناول اليد / سعره معقول",ipa:"/əˈfɔːdəbl/",
+ def:"cheap enough for ordinary people to pay for",
+ exp:"سعره معقول ومش غالي على الناس العادية. سؤال الفهم بيسأل إيه اللي يثبت إن فكرة عمر ميسورة — الإجابة: تكلفة المواد أقل من 3000 جنيه.",
+ ex:"A journalist asked whether the technology was affordable for lower-income families.",exAr:"صحفي سأل لو التكنولوجيا دي في متناول الأسر محدودة الدخل.",
+ syn:["inexpensive","low-cost","reasonable"],ant:["expensive","unaffordable","costly"],
+ coll:["affordable housing","affordable for families","affordable technology"],
+ fam:"afford (v) · affordability (n)",
+ hook:"afford = يقدر يدفع. affordable = ينفع الناس تدفع."},
+
+{id:"v43",g:"youth",src:"text",w:"campaign",ar:"حملة",ipa:"/kæmˈpeɪn/",
+ def:"a planned series of actions to achieve a particular goal",
+ exp:"مجموعة أنشطة منظّمة عشان هدف. فرحانة بدأت حملة تنظيف النيل بـ 5 أصحاب بس.",
+ ex:"She started a Nile clean-up campaign with just five friends.",exAr:"بدأت حملة لتنظيف النيل بـ 5 أصحاب بس.",
+ syn:["drive","movement","operation"],ant:[],
+ coll:["launch a campaign","a clean-up campaign","an awareness campaign"],
+ fam:"campaigner (n) · campaign (v)",
+ hook:"حملة انتخابية = election campaign. نفس الفكرة: مجهود منظّم لفترة عشان هدف."},
+
+{id:"v44",g:"youth",src:"text",w:"volunteers",ar:"متطوّعون",ipa:"/ˌvɒlənˈtɪəz/",
+ def:"people who do work without being paid",
+ exp:"ناس بتشتغل من غير فلوس، بمزاجها، عشان تساعد. حملة النيل وصلت لأكتر من 200 متطوّع في سنة.",
+ ex:"It grew to over two hundred volunteers within a year.",exAr:"كبرت لأكتر من 200 متطوّع في خلال سنة.",
+ syn:["helpers","unpaid workers"],ant:["paid staff"],
+ coll:["recruit volunteers","volunteer work","volunteer groups"],
+ fam:"volunteer (n/v) · voluntary (adj) · voluntarily (adv)",
+ hook:"voluntary = تطوّعي. volunteer = المتطوّع نفسه."},
+
+{id:"v45",g:"youth",src:"text",w:"urgency",ar:"إلحاح / ضرورة عاجلة",ipa:"/ˈɜːdʒənsi/",
+ def:"the need to act immediately, without delay",
+ exp:"الحاجة مستعجلة ومينفعش نستنى. الكتاب بيتكلم عن the urgency of action وإن الـ window for action is narrowing.",
+ ex:"The urgency of action is clear: the window for action is narrowing.",exAr:"إلحاح التحرّك واضح: نافذة العمل بتضيق.",
+ syn:["pressure","immediacy","pressing need"],ant:["delay","complacency"],
+ coll:["a sense of urgency","the urgency of action"],
+ fam:"urgent (adj) · urgently (adv)",
+ hook:"urgent = مستعجل. زي رسالة urgent على الموبايل."}
+];
+
+/* ---------- خرائط المفردات (تجمعات معنى) ---------- */
+const VGROUPS = {
+  climate:{ar:"المناخ والأرض",en:"Climate & the planet",color:"#38e0a8"},
+  energy:{ar:"الطاقة المتجددة",en:"Renewable energy",color:"#43b6f7"},
+  egypt:{ar:"مشاريع مصر الخضراء",en:"Egypt's green projects",color:"#ffb454"},
+  youth:{ar:"الشباب والتحرّك",en:"Youth action",color:"#c79bff"}
+};
+
+/* ---------- قصص للحفظ (Storytelling) ---------- */
+const VSTORIES = {
+  climate:{
+    ar:"قصة الحفظ: الشمس بتنوّر، والحرارة بتتحبس جوه «صوبة» من CO₂. الصوبة بتسخّن، فالجليد في القطب بيدوب <b>at an alarming rate</b>، ومستوى البحر بيطلع. البحر بيسخن فبيبقى <b>acidification</b>، والمرجان بيفقد لونه — <b>bleaching</b>. الرياح بقت أعنف: <b>hurricanes</b> بشدّة (<b>intensity</b>) أكبر. الأرض الخصبة (<b>fertile</b>) بقت <b>arid</b>. أنواع كتير بتموت لحد <b>extinction</b>، فـ <b>biodiversity</b> بتقل. العلماء في <b>consensus</b>: لازم نتحرّك، لأن كل <b>fraction</b> من الدرجة بيفرق، والضرر ممكن يكون <b>irreversible</b>.",
+    en:"Sunlight in → heat trapped → ice melts → seas rise → reefs bleach → storms intensify → land dries → species vanish."
+  },
+  energy:{
+    ar:"قصة الحفظ: الشمس والرياح والمية وحرارة الأرض = <b>renewable</b>. الشمس أرخص وأسرع نموًا، ومصر عندها <b>flagship</b> مشروع: بنبان. المشكلة إن الشمس مش بتنوّر بالليل — دي الـ <b>intermittency</b>. الحل: <b>battery storage</b>. عشان كده محتاجين <b>investment</b> من الحكومات والشركات، والتحوّل بقى <b>economic</b> مش بيئي بس. النهاية: شبكة (<b>grid</b>) متجددة بالكامل <b>achievable</b> في حياتنا.",
+    en:"Sun + wind + water + earth heat → intermittency → batteries → investment → achievable grid."
+  },
+  egypt:{
+    ar:"قصة الحفظ: مصر بتحاول تبقى مستدامة (<b>sustainability</b>). محطة بنبان بتطلّع كهربا نظيفة. مبادرة <b>Go Green</b> بترفع <b>awareness</b> وتقلل البلاستيك. برنامج المدن الخضراء فيه <b>recycling</b> و<b>efficiency</b> في المباني ومواصلات نظيفة. وفي <b>e-waste</b> قوانين جديدة. النتيجة: <b>emissions</b> أقل — بس بشرط الحكومة والمواطن يشتغلوا مع بعض.",
+    en:"Awareness → initiative → recycling → efficiency → lower emissions."
+  },
+  youth:{
+    ar:"قصة الحفظ: في مؤتمر شباب البيئة بالقاهرة، الأستاذة هناء كريم قالت إنها عمرها ما شافت <b>determination</b> بالشكل ده. عمر طه صمّم سخّان شمسي <b>affordable</b> (أقل من 3000 جنيه) بيقلل الفاتورة 40%. فريدة مصطفى بدأت <b>campaign</b> تنظيف النيل بـ 5 أصحاب، ووصلت لـ 200 <b>volunteers</b> في سنة. الرسالة: تحرّك، however small — والحكاية كلها محتاجة <b>urgency</b>.",
+    en:"Determination → affordable innovation → campaign → volunteers → urgency."
+  }
+};
+/* ============================================================
+   LESSONS — كل المحتوى مبني على كتاب الوزارة، الجزء الأول، ص 140–169
+   ============================================================ */
+const LESSONS = [
+{
+ id:"l51", no:"5.1", sec:"A · Climate Change",
+ titleEn:"The Climate Crisis", titleAr:"أزمة المناخ", pages:"143 – 149",
+ idea:"الأرض بتسخن لأننا بنحرق وقود أحفوري، وده بيحبس الحرارة جوه الغلاف الجوي. النتايج مش توقّعات بعد كده: هي بتحصل دلوقتي، وأفقر الناس هما اللي بيدفعوا التمن أكتر من غيرهم.",
+ blocks:[
+  {h:"١. تأثير الصوبة من الصفر", p:[
+    "الشمس بتبعت طاقة للأرض في صورة إشعاع. جزء منها بيتعكس ويرجع للفضا، وجزء بيتشرب في الأرض وبيسخّنها. الأرض السخنة بترجع تبعت حرارة للفضا تاني.",
+    "المشكلة: في الغلاف الجوي فيه غازات — أهمها ثاني أكسيد الكربون CO₂ — بتشتغل زي <b>زجاج الصوبة</b>. الضوء بيدخل، لكن الحرارة الراجعة بيتحبس جزء منها جوه. فالحرارة بتتراكم، والأرض بتسخن.",
+    "الغازات دي زادت بشكل هائل بعد <b>الثورة الصناعية</b>، لأننا بقينا نحرق <b>fossil fuels</b>: فحم، بترول، غاز طبيعي. النص بيقول بالحرف إن نشاط الإنسان هو <b>the primary driver</b> — المحرّك الأساسي، مش عامل ثانوي."
+  ], eg:{en:"These emissions create what is known as the 'greenhouse effect', which traps heat and raises global temperatures.", ar:"الانبعاثات دي بتعمل اللي بنسميه «تأثير الصوبة»، اللي بيحبس الحرارة ويرفع حرارة الأرض."}},
+  {h:"٢. خمس نتايج — بنفس ترتيب الكتاب", p:["الكتاب بيعطيك عناوين وعليك توصّلها بفقرات النص. العناوين الخمسة هي خريطة الوحدة كلها، احفظها بالترتيب:"],
+   table:{head:["الفقرة","العنوان","الفكرة في سطر"],
+    rows:[
+     ["2","Melting ice & rising seas","الجليد بيدوب بسرعة مقلقة ⟸ منسوب البحر بيطلع ⟸ مدن ساحلية وجزر منخفضة في خطر."],
+     ["3","Extreme weather events","حرارة أعلى ⟸ أعاصير وحرائق وجفاف وفيضانات بشدّة أكبر."],
+     ["4","Biodiversity loss","الموائل بتتحرك ⟸ الأنواع مش قادرة تتأقلم ⟸ الشعاب بتموت ⟸ الانقراض السادس."],
+     ["5","Food security threats","مطر متغيّر + حرّ ⟸ محاصيل أقل ⟸ مناطق خصبة بقت جافة."],
+     ["6","The urgency of action","إجماع علمي على حد 1.5°م، والنافذة بتضيق."]]}},
+  {h:"٣. الأرقام اللي بتيجي في الامتحان", p:["مش لازم تحفظ أرقام كتير، بس الخمسة دول بيتكرّروا في الأسئلة:"],
+   table:{head:["الرقم / الاسم","إيه بالظبط"],
+    rows:[
+     ["1 metre by 2100","أقصى ارتفاع متوقّع لمنسوب البحر بحلول 2100، وممكن يشرّد مئات الملايين."],
+     ["2023","سنة حرائق ضربت أجزاء من كندا واليونان وأستراليا، ودرجات قياسية في كل القارات."],
+     ["Great Barrier Reef","مثال الكتاب على خطر التنوّع البيولوجي — موجات bleaching جماعية متكرّرة."],
+     ["1.5°C","الحد الآمن فوق مستويات ما قبل الثورة الصناعية. فوقه: نتايج disastrous و irreversible."],
+     ["sixth mass extinction","وصف الكتاب لحجم ما يحدث الآن في تاريخ الأرض."]]}},
+  {h:"٤. نقطة مهمة في النص: من اللي بيدفع التمن؟", p:[
+    "النص بيقول إن <b>the poorest communities, who contribute the least</b> — أفقر المجتمعات، وهي أقل اللي بيساهموا في المشكلة، هي أكتر اللي بتتضرر. الجملة دي بتيجي كسؤال اختيار من متعدد كتير، والإجابة دايمًا «أفقر المجتمعات» مش «الجزر» ولا «القطب».",
+    "وفي آخر فقرة ثلاث عبارات بتحمل معنى «الوقت بيجري»: <b>the window for action is narrowing</b> · <b>every fraction of a degree matters</b> · <b>irreversible</b>. أي سؤال بيسأل «أي عبارة تدل على إن الوقت بيخلص؟» إجابته أول واحدة فيهم."
+  ], cls:"exam"},
+  {h:"٥. القاعدة اللي بتحسم تمارين السبب والنتيجة", p:[
+    "الكتاب بيعرض جدول Cause-and-Effect في ص147. القاعدة كلها في سطر: <b>شوف اللي بعد الرابط</b>.",
+    "<b>because of / due to / owing to</b> بيهم ييجي بعدهم <b>اسم أو عبارة اسمية</b> (noun phrase). <b>because / since / as</b> لازم بعدهم <b>جملة كاملة</b> (فاعل + فعل). <b>as a result / as a consequence / therefore / consequently</b> بيبدأوا جملة جديدة. <b>lead(s) to / result(s) in / cause(s)</b> بعدهم اسم أو V-ing."
+  ], table:{head:["النوع","الرابط","يتبعه","مثال"],
+    rows:[
+     ["سبب","because of / due to / owing to","اسم أو عبارة اسمية","Due to the heat, crops failed."],
+     ["سبب","because / since / as","جملة كاملة","Because the ice melts, seas rise."],
+     ["نتيجة","as a result / as a consequence","جملة جديدة","As a result, sea levels rose."],
+     ["نتيجة","therefore / consequently","جملة جديدة","Therefore, action is urgent."],
+     ["نتيجة","lead(s) to / result(s) in / cause(s)","اسم أو V-ing","This leads to rising temperatures."]]}},
+  {h:"فخاخ الامتحان في الدرس ده", p:[], cls:"trap", list:[
+    "<b>because of + جملة</b> = غلط دايمًا. لو بعد الفراغ «the planet is warming» (فاعل + فعل) يبقى الإجابة Since أو Because، مش Because of.",
+    "<b>False مقابل Not Given</b>: لو النص قال العكس ⟸ False. لو النص ما قالش حاجة عن الموضوع أصلًا ⟸ Not Given. جملة «منسوب البحر بينخفض» ⟸ False (النص قال بيطلع). جملة عن حاجة مش موجودة خالص ⟸ Not Given.",
+    "<b>الكلمات المطلقة</b> زي all / never / only / no new بتخلي العبارة غلط في النصوص العلمية المتحفّظة. الكتاب بيحبّ يختبر النقطة دي.",
+    "سؤال «Which phrase means becoming dry?» إجابته من النص: <b>becoming increasingly dry</b> — مش كلمة من برّه."
+  ]},
+  {h:"سؤال JRE جاهز (Justify – Reason – Evidence)", p:[
+    "سؤال الكتاب: To what extent do you agree that humans are mainly responsible for climate change?",
+    "القالب: <b>Claim</b> (رأيك) ⟸ <b>Reason</b> (ليه) ⟸ <b>Evidence</b> (دليل من النص) ⟸ <b>Link</b> (ارجع لرأيك).",
+    "نموذج: <i>I largely agree. Human activity is the primary driver of the crisis because the burning of fossil fuels since the Industrial Revolution has released billions of tons of CO₂, and this is what traps heat. The text also notes that the sixth mass extinction is caused by human activity. However, natural factors still play a part, so responsibility is mainly, not entirely, human.</i>"
+  ], cls:"exam"}
+ ]
+},
+
+{
+ id:"l52", no:"5.2", sec:"A · Climate Change",
+ titleEn:"Renewable Energy — Powering a Sustainable Future", titleAr:"الطاقة المتجددة", pages:"150 – 156",
+ idea:"الطاقة المتجددة مابقيتش فكرة بيئية رومانسية: بقت أرخص وأسرع في النمو، والتحوّل بقى قرار اقتصادي. المشكلة الحقيقية اللي فاضلة إن الشمس مش بتنوّر بالليل — اسمها intermittency — وحلّها تخزين البطاريات.",
+ blocks:[
+  {h:"١. أربع مصادر — جدول الكتاب ص150", p:["احفظ الجدول ده كوحدة واحدة، لأن أسئلة الاستماع والقراءة بتدور حواليه:"],
+   table:{head:["المصدر","إزاي بيشتغل","الميزة في الكتاب"],
+    rows:[
+     ["Solar — ألواح كهروضوئية","الألواح بتحوّل ضوء الشمس لكهربا","Cost drop — وبنبان مشروع مصر الرائد"],
+     ["Wind — توربينات","بتستغل الطاقة الحركية للرياح","Growing — ومزارع الرياح البحرية بتدّي كهربا ثابتة"],
+     ["Hydro — مائية","المية المتحركة بتلف التوربينات","Reliable — كهربا ثابتة مهما كان الطقس"],
+     ["Geothermal — حرارة الأرض","حرارة باطن الأرض بتلف التوربينات","Non-stop — وبصمة كربونية منخفضة جدًا"]]}},
+  {h:"٢. البودكاست: أهم فكرة فيه", p:[
+    "الكتاب بيطبع ملخّص للبودكاست في ص152-153 مع صندوق كلمات: investment · economic · renewable · battery · fossil · intermittency · achievable. حلّ الفراغات من الصندوق نفسه، والملخّص ده بيحسم معظم أسئلة الاختيار.",
+    "الفكرة المركزية: التحوّل مابقاش «environmental choice» بس، لكن «an economic one» كمان. وأكبر تحدي = <b>intermittency</b>، والحل = <b>battery storage</b>. والنهاية متفائلة: مع الاستثمار الصح، شبكة متجددة بالكامل <b>achievable</b> في حياتنا."
+  ], eg:{en:"With the right investment from governments and businesses, a fully renewable grid is achievable within our lifetime.", ar:"بالاستثمار الصح من الحكومات والشركات، شبكة كهربا متجددة بالكامل ممكنة في حياتنا."}},
+  {h:"٣. قواعد: الأفعال الناقصة (Modal verbs) ص154", p:[
+    "الأفعال الناقصة بتضيف «موقف» للجملة: إمكانية، نصيحة، شك، أو ضرورة. ومش بتاخد -s ولا -ed ولا -ing. النفي بـ not بعدها، والسؤال بترتيب مقلوب.",
+    "الحسم في الامتحان بيجي من <b>الكلمة اللي بين قوسين في السؤال</b>: ability ⟸ can/could · advice / recommendation ⟸ should / ought to · possibility ⟸ may / might · necessity / urgency ⟸ must."
+  ], table:{head:["الفعل","الوظيفة","مثال من الكتاب"],
+    rows:[
+     ["can / could","إمكانية أو قدرة","Solar energy could power entire cities by 2050."],
+     ["should / ought to","نصيحة أو التزام","Households should switch to renewable energy."],
+     ["may / might","عدم يقين — تحوّط","Battery storage may solve the problem of intermittency."],
+     ["must","ضرورة قوية أو إلحاح","Governments must invest in clean energy now."]]}},
+  {h:"٤. الكتابة: منشور تعريفي (Leaflet) ص155-156", p:[
+    "الـ leaflet ورقة/منشور بيشرح موضوع بسرعة. عناصره الستة اللي الكتاب بيعدّدها: headline لافت · subheadings · bullet points · call to action · tone ودود · visuals.",
+    "وتعليمة الكتاب المهمة: استخدم <b>modal verbs</b> في المنشور عشان تنصح وتقيّم بحذر، ومتكلّمش كل حاجة كأنها حقيقة مطلقة. يعني المنشور نفسه اختبار على قواعد الدرس."
+  ], cls:"exam"},
+  {h:"فخاخ الامتحان في الدرس ده", p:[], cls:"trap", list:[
+    "أي عبارة فيها <b>All governments</b> أو <b>no new employment</b> أو <b>alone is sufficient</b> ⟸ غلط. الكتاب بيصيغ الحقيقة دايمًا بحذر (governments and businesses، not alone).",
+    "<b>Battery technology remains a major obstacle</b> ⟸ غلط، لأن الملخّص بيقول إن تقدّم البطاريات بيحلّ المشكلة.",
+    "في سؤال «أسرع مصدر نموًا» الإجابة <b>solar</b>، والدليل جدول ص150 (Cost drop) — مش الرياح، رغم إن الرياح مذكورة كتير.",
+    "متخلطش بين <b>economic</b> (اقتصادي) و <b>economical</b> (موفّر/رخيص)."
+  ]},
+  {h:"جملة تقدر تستخدمها في أي إجابة عن الطاقة", p:[
+    "<i>Renewable energy could replace a large share of fossil fuels, although intermittency may remain a challenge until battery storage improves.</i> — لاحظ: could للإمكانية، may للتحوّط، although للتنازل. تلات أدوات الدرس في جملة واحدة."
+  ], cls:"exam"}
+ ]
+},
+
+{
+ id:"l53", no:"5.3", sec:"B · Egypt's Green Change Makers",
+ titleEn:"Greening Projects in Egypt", titleAr:"مشاريع مصر الخضراء", pages:"157 – 161",
+ idea:"مصر بتواجه مشاكل بيئية حقيقية (زحمة، تلوّث، زبالة، مية) وبتردّ بمشاريع كبيرة + قوانين + وعي. الدرس بيقول حاجة واحدة مهمة: الحكومة لوحدها مش كفاية، والمواطن لوحده مش كفاية.",
+ blocks:[
+  {h:"١. المشاريع اللي بيذكرها الدرس", p:["الأسماء دي بتتكرر في أسئلة الاستماع والكتابة، فلازم تعرف كل واحد بيعمل إيه:"],
+   table:{head:["المشروع","بيعمل إيه","الكلمة المفتاحية"],
+    rows:[
+     ["Benban Solar Park — بنبان، أسوان","أكبر محطة شمسية، بتطلّع كهربا نظيفة وتقلل التلوّث","clean electricity · flagship"],
+     ["Go Green initiative","مبادرة وطنية بترفع الوعي وتقلل البلاستيك وتشجّع إعادة التدوير","awareness · recycling"],
+     ["Green Cities Programme","برنامج في القاهرة: إعادة تدوير الزبالة، مواصلات نظيفة، كفاءة الطاقة في المباني","efficiency · clean transport"],
+     ["قوانين المخلفات الإلكترونية","قوانين وبرامج جديدة لإدارة الـ e-waste بأمان","e-waste"],
+     ["فنادق شرم الشيخ","بتستخدم طاقة شمسية/متجددة","renewable energy"]]}},
+  {h:"٢. الفكرة اللي بيحبّوا يسألوا عليها", p:[
+    "آخر سؤال في البودكاست: إيه اللي محتاجينه عشان جهود مصر تنجح؟ الإجابة دايمًا: <b>both government action and individual behaviour change</b>. أي إجابة فيها «الحكومة بس» أو «الأفراد بس» أو «مساعدة دولية بس» غلط.",
+    "وده كمان موضوع المناظرة في ص160: <i>Government projects are more effective than individual actions in Egypt</i> — والحجّة القوية هي إن الاتنين مكمّلين لبعض."
+  ], cls:"exam"},
+  {h:"٣. قواعد: ظروف الدرجة والتكرار واليقين ص160-161", p:[
+    "الظروف دي مش زينة: هي بنود في تصحيح الكتابة، وفي أسئلة الاختيار بتفرق بين «بيحصل دايمًا» و«بيحصل ساعات».",
+    "عندك تلات عائلات: <b>degree</b> (إلى أي مدى؟) · <b>frequency</b> (كل قد إيه؟) · <b>certainty / stance</b> (موقف الكاتب إيه؟)."
+  ], table:{head:["النوع","أمثلة","في السياق"],
+    rows:[
+     ["Degree — الدرجة","significantly · greatly · largely · considerably · slightly","Egypt has significantly reduced its reliance on fossil fuels."],
+     ["Frequency — التكرار","consistently · regularly · rarely · frequently","Egypt is increasingly investing in clean energy."],
+     ["Certainty / Stance","clearly · undoubtedly · arguably · currently · generally","Clearly, individual action alone is not enough."]]}},
+  {h:"٤. الكتابة: فقرة جدلية عن مستقبل مصر الأخضر ص161", p:[
+    "المطلوب 150–180 كلمة، وفيها: مثالين حقيقيين من مشاريع مصر + اقتراح من عندك + تركيب سبب ونتيجة + جملة خاتمة + ظرفين درجة على الأقل + ظرفين تكرار.",
+    "نموذج قصير: <i>Egypt has significantly expanded clean energy, and Benban Solar Park now produces electricity from sunlight on a national scale. The Green Cities Programme regularly funds recycling and clean transport in Cairo. Because of this, air quality in some districts is improving. Nevertheless, individuals must consistently separate waste, since government projects cannot succeed alone.</i>"
+  ], cls:"exam"}
+ ]
+},
+
+{
+ id:"l54", no:"5.4", sec:"B · Egypt's Green Change Makers",
+ titleEn:"Individual and Collective Actions", titleAr:"أفعال فردية وجماعية", pages:"162 – 166",
+ idea:"النص كله عن شباب مصريين عملوا حاجات حقيقية — ومكتوب بطريقة تجعله تمرين كلام منقول (reported speech) كامل. الدرس بيعلّمك تقرأ الحدث وتفرّق بين الرقم والدليل والرأي.",
+ blocks:[
+  {h:"١. مين عمل إيه (النص ص163)", p:["دي المعلومات اللي الأسئلة بتدور حوالينها بالحرف:"],
+   table:{head:["الشخص","مين هو","عمل إيه","الرقم / الدليل"],
+    rows:[
+     ["Ms. Hana Karim","منسّقة مؤتمر شباب البيئة بالقاهرة","افتتحت المؤتمر بكلام عن إصرار الشباب، وقفلت بتذكير المندوبين بمكانة مصر","had never seen so much determination"],
+     ["Omar Taha","طالب هندسة، جامعة القاهرة","فريقه صمّم سخّان مياه شمسي رخيص يتركّب على أسطح عادية","يقلل الفاتورة حتى 40% · المواد أقل من 3000 جنيه"],
+     ["Farida Mustafa","عندها 16 سنة، من الأقصر","بدأت حملة تنظيف النيل","5 أصحاب ⟸ أكتر من 200 متطوّع في سنة"]]}},
+  {h:"٢. الكلام المنقول (Reported Speech) — من نص الكتاب مش من صندوق قواعد", p:[
+    "الوحدة بتطلب في أهدافها (ص141) إنك تستخدم reported speech عشان تنقل آراء الآخرين، والنص كله مكتوب بيها. مش موجود في صندوق قواعد منفصل، فالشرح هنا مبني على جُمل النص نفسه — وده اللي محتاجه فعلًا.",
+    "القاعدة: ترجع زمن فعل النقل خطوة للوراء (backshift)، وتغيّر الضمائر والظروف الزمنية."
+  ], table:{head:["فعل النقل","من النص","التحويل"],
+    rows:[
+     ["say / said that","She said that she had never seen so much determination.","ماضي بسيط ⟸ ماضي تام"],
+     ["add / added that","She added that the solutions were already being developed.","مضارع ⟸ ماضي"],
+     ["tell + مفعول + that","He told the audience that his team had designed a heater.","told لازم بعدها مفعول"],
+     ["explain / explained that","He explained that the device could reduce a bill.","can ⟸ could"],
+     ["ask / asked whether / if","A journalist asked him whether the technology was affordable.","سؤال بدون أداة استفهام ⟸ whether/if"],
+     ["warn / warned that","She warned that the river was changing rapidly.","مضارع مستمر ⟸ ماضي مستمر"],
+     ["encourage + مفعول + to","She encouraged everyone to take action.","أمر ⟸ to + مصدر"],
+     ["reply / replied that","Omar replied that the total cost was less than 3000 pounds.","ماضي بسيط ⟸ ماضي بسيط/تام"]]}},
+  {h:"٣. جدول التراجع الزمني في سطر", p:[
+    "present simple ⟸ past simple · present continuous ⟸ past continuous · past simple ⟸ past perfect · present perfect ⟸ past perfect · will ⟸ would · can ⟸ could · may ⟸ might · must ⟸ had to.",
+    "ولو الحقيقة لسه صحيحة ومهمة، ممكن ماترجّعش الزمن: <i>She said that the river is changing rapidly.</i> — لكن الكتاب بيفضّل التراجع، فامشي عليه في الامتحان."
+  ], cls:"exam"},
+  {h:"٤. مهارة سؤال «بديل الكلمة من النص»", p:["الكتاب بيسأل: هات من النص كلمة بمعنى persistence / inexpensive / unforgettable / very well-placed / representative. الحل دايمًا كلمة موجودة حرفيًا في النص:"],
+   table:{head:["الكلمة المطلوبة","البديل في النص"],
+    rows:[
+     ["persistence (إصرار)","determination"],
+     ["inexpensive (رخيص)","low-cost / affordable"],
+     ["unforgettable (ما بتتنسيش)","memorable"],
+     ["very well-placed (في مكانة مميزة)","specially positioned"],
+     ["representative (ممثّل)","delegates"]]}},
+  {h:"فخاخ الدرس ده", p:[], cls:"trap", list:[
+    "<b>told that</b> بدون مفعول = غلط. الصح: told <b>the audience</b> that.",
+    "سؤال «إيه اللي النشطاء مش بيعملوه؟» الإجابة <b>ignoring environmental problems</b> — لأن باقي الاختيارات كلها مذكورة في النص.",
+    "الرقم لوحده مش دليل كفاية: 40% و 3000 جنيه هما الدليل، لكن 200 متطوّع في سنة هو الدليل على إن التغيير ممكن.",
+    "في التقرير المنقول متنساش تغيّر <b>the river was changing</b> (مش is changing) لو بتحكي بصيغة الماضي."
+  ]}
+ ]
+},
+
+{
+ id:"l55", no:"5.5", sec:"Assessment",
+ titleEn:"Summative Assessment & Exam Skills", titleAr:"التقييم النهائي ومهارات الامتحان", pages:"167 – 169",
+ idea:"الوحدة بتقفل بمهمة كتابة واحدة (150–180 كلمة) + تقييم ذاتي. الجزء ده بيجمع كل حاجة اتعلمتها في فقرة واحدة.",
+ blocks:[
+  {h:"١. مهمة الكتابة (ص167)", p:[
+    "تكتب فقرة جدلية 150–180 كلمة، وتختار واحد من سؤالين:",
+    "<b>A.</b> What does it mean to take responsibility for the environment in today's world?",
+    "<b>B.</b> How do cultural and economic differences shape our responses to environmental problems?",
+    "الكتاب بيديك هيكل جاهز في ص167: جملة افتتاحية فيها الرأي ⟸ Firstly + This is because + For example ⟸ However + some people claim + They argue ⟸ Although this may be true + I believe ⟸ For instance + This shows that ⟸ In conclusion + because + While other views exist … remains more convincing."
+  ], cls:"exam"},
+  {h:"٢. قائمة تحقق قبل ما تسلّم", p:[], list:[
+    "جملة أولى تقول رأيي بوضوح (مش مقدمة عامة).",
+    "فكرة رئيسية واحدة للفقرة — مفيش فكرتين.",
+    "سببين على الأقل + دليل أو مثال لكل سبب.",
+    "جملة تنازل: Although / While it is true that …",
+    "تركيب سبب ونتيجة واحد على الأقل (because of / as a result / leads to).",
+    "فعل ناقص واحد على الأقل (should / could / may / must).",
+    "ظرف درجة وظرف تكرار على الأقل.",
+    "جملة خاتمة تعيد صياغة الرأي — مش نسخة منه بالحرف، ومن غير فكرة جديدة."
+  ]},
+  {h:"٣. نموذج إجابة (157 كلمة) على السؤال A", p:[
+    "<i>Clearly, taking responsibility for the environment now means more than changing personal habits. This is because the scale of the crisis has largely outgrown what individuals can fix alone. Egypt has significantly reduced its reliance on fossil fuels through large projects such as Benban Solar Park, and the Green Cities Programme regularly funds recycling and clean transport in Cairo. Because of this, national policy achieves in months what households could rarely achieve in years. Although some people argue that individual action is merely symbolic, the evidence suggests otherwise: Farida Mustafa began a Nile clean-up with five friends and consistently grew it to over two hundred volunteers within a year. This shows that individual action creates the public pressure that policy needs. In conclusion, responsibility is arguably shared: governments must build the systems, but citizens must use them.</i>",
+    "عدّ الأدوات في النموذج: ظروف درجة (largely · significantly)، ظروف تكرار (regularly · rarely · consistently)، ظرف يقين (Clearly · arguably)، سببية (This is because · Because of this)، فعل ناقص (must)، ومثالين مصريين."
+  ], cls:"exam"},
+  {h:"٤. تقييمك الذاتي (ص169)", p:["قبل ما تسيب الوحدة، قيّم نفسك في: قراءة مقال مناخي واستخراج الدليل · مفردات المناخ والطاقة · تراكيب السبب والنتيجة · الأفعال الناقصة · الاستماع لبودكاست · كتابة فقرة جدلية · بناء حجة JRE. الموقع ده بيقيس جزء من ده تلقائيًا في لوحة التقدّم."]}
+ ]
+},
+
+{
+ id:"gram", no:"G", sec:"Quick reference",
+ titleEn:"Grammar in one page", titleAr:"القواعد في صفحة", pages:"147 · 154 · 160 · 163",
+ idea:"كل قواعد الوحدة في صفحة واحدة: تراكيب السبب والنتيجة، الأفعال الناقصة، ظروف الدرجة والتكرار، والكلام المنقول. كلها من الكتاب — من الجداول أو من نصوصه.",
+ blocks:[
+  {h:"١. Cause & Effect", table:{head:["الرابط","يتبعه","مثال"],
+    rows:[
+     ["because of / due to / owing to","اسم أو عبارة اسمية","Owing to changing rainfall, regions are becoming arid."],
+     ["because / since / as","جملة كاملة","Since the planet is warming, glaciers are melting."],
+     ["as a result / as a consequence / therefore / consequently","جملة جديدة","Consequently, many species struggle to adapt."],
+     ["lead(s) to / result(s) in / cause(s)","اسم أو V-ing","Extreme heat leads to reducing crop yields."]]}},
+  {h:"٢. Modals", table:{head:["الفعل","المعنى","مثال"],
+    rows:[
+     ["can / could","إمكانية / قدرة","Wind farms can generate enough electricity."],
+     ["should / ought to","نصيحة / التزام","Governments should invest more."],
+     ["may / might","احتمال غير مؤكد","Electric vehicles may become the standard."],
+     ["must","ضرورة / إلحاح","Governments must invest now."]]}},
+  {h:"٣. Adverbials", p:["Degree: significantly · greatly · largely · considerably · slightly. Frequency: consistently · regularly · rarely · frequently. Certainty: clearly · undoubtedly · arguably · currently · generally."]},
+  {h:"٤. Reported speech", p:["say ⟸ said that · tell ⟸ told + مفعول + that · ask ⟸ asked whether/if · warn ⟸ warned that · encourage ⟸ encouraged + مفعول + to. والتراجع: present ⟸ past · past ⟸ past perfect · will ⟸ would · can ⟸ could · may ⟸ might · must ⟸ had to."]}
+ ]
+}
+];
+
+/* ============================================================
+   SOURCES — كل مصدر اتفحص فعليًا
+   ============================================================ */
+const SOURCES = [
+ {t:"كتاب اللغة الإنجليزية — الصف الثاني الثانوي، نظام البكالوريا المصرية، الجزء الأول (172 صفحة)",
+  kind:"ok", badge:"المصدر الأساسي — اتقرأ صفحة صفحة",
+  d:"ده المصدر الوحيد اللي كل حاجة في الموقع اتبنت عليه. الوحدة 5 «The Greenhouse Effect» من ص140 لـ169: Overview · 5.1 · 5.2 · 5.3 · 5.4 · 5.5 Assessment · تقييم ذاتي. الكتاب نسخة ممسوحة بالصور (CamScanner) بدون طبقة نص، فكل صفحة اتقرأت من صورتها. المفردات والقواعد وأرقام النصوص والأمثلة كلها منقولة من الكتاب نفسه.",
+  u:"https://eg.afedne.com/library/file/136"},
+ {t:"فهرس منهج اللغة الإنجليزية تانية بكالوريا 2027 — elbakalorya.com",
+  kind:"ok", badge:"تحقّق متقاطع — اتطابق مع الكتاب",
+  d:"استخدمته للتأكد من خريطة الوحدة (العنوان، المفهوم، الأقسام، أرقام الصفحات) قبل ما أفتح الكتاب. كل الأرقام اللي فيه طابقت الكتاب الممسوح: الوحدة 5 تبدأ ص140 وتنتهي ص169، والمفهوم Sharing the Planet، والقسمين A و B. والموقع ده نفسه بيقول إنه قرأ الكتاب صورة صورة لأنه بدون طبقة نص.",
+  u:"https://elbakalorya.com/manhag-english-tanya-bac/"},
+ {t:"شرح Unit 5 — elbakalorya.com",
+  kind:"ok", badge:"مصدر مساعد — اتراجع، ومش منقول",
+  d:"شرح معلّم للوحدة استخدمته كمقارنة تانية (خصوصًا حل تمارين القواعد وترتيب المفردات). كل حاجة في الموقع اتأكدت من الكتاب الأول؛ ولما اختلفت صياغة، مشيت على الكتاب. الموقع ده مش تابع للوزارة، فهو مصدر معلّم مش مصدر رسمي.",
+  u:"https://elbakalorya.com/dars-english-5/"},
+ {t:"نسخة PDF للكتاب — الجزء الأول (172 صفحة، 48.6 ميجا) — nezakr.net",
+  kind:"ok", badge:"مسار تحميل بديل",
+  d:"صفحة تحميل للكتاب نفسه. استخدمت نسخة مطابقة من نفس الكتاب (Eng-L1-EB-Part1) للتحقق. مش لازم تحمّلها عشان تستخدم الموقع — الملف تقيل على نت 1.5 ميجا.",
+  u:"https://www.nezakr.com/edu/p/2431/"}
+];
+
+const UNVERIFIED = [
+ {t:"تسجيلات الاستماع (البودكاست) مش مرفقة",
+  d:"الوحدة فيها أربع مهام استماع (بودكاست الطاقة ص151-152، وبودكاست المشاريع المصرية ص158-159). الملفات الصوتية مش موجودة في نسخة الكتاب اللي اتراجعت، والكتاب نفسه مطبوع فيه <b>ملخّص</b> للبودكاست + صندوق كلمات. فإجابات أسئلة الاستماع في الموقع مبنية على الملخّص المطبوع والكلمات المطبوعة فقط، والأسئلة اللي محتاجة تسمع الصوت نفسه (زي: أي دولة نجحت في التحوّل؟ وإيه اللي هييجي في الجزء الجاي من البودكاست؟) مذكورة هنا على إنها <b>غير قابلة للتحقق</b> ومش هتلاقيها في التمارين."},
+ {t:"مافيش امتحانات سابقة منشورة رسميًا للوحدة",
+  d:"نظام البكالوريا جديد، ومفيش نماذج امتحانات رسمية منشورة لهذه الوحدة. عشان كده كل أسئلة الموقع مكتوبة على <b>نمط أسئلة الكتاب نفسه</b> (اختيار من متعدد، صح/خطأ، ملء فراغ، بديل الكلمة، كلام منقول) — ومفيش أي «توقّعات امتحان» ولا «أسئلة متوقّعة من المدرسين»، التزامًا بقاعدة عدم تلفيق أي توقّع."},
+ {t:"مفيش فيديوهات يوتيوب متحقَّق منها",
+  d:"بحثت عن دروس فيديو للوحدة دي تحديدًا، لكن مفيش فيديو قدرت أتأكد إنه يغطي الوحدة دي بالظبط (الوحدة جديدة، ومعظم المحتوى المنشور على يوتيوب لسه بيغطي المنهج القديم — اللي كانت وحدته الخامسة مختلفة تمامًا). بدل ما أحط لينكات مش متأكد منها، سبتلك لينكات بحث جاهزة تحت."},
+ {t:"النسخة اللي راجعتها = الجزء الأول",
+  d:"الوحدة 5 هي آخر وحدة في الجزء الأول (الترم الأول). لو منهجك بيقسّم السنة بشكل مختلف في مدرستك، راجع رقم الصفحة مع كتابك: الوحدة لازم تبدأ عند ص140."}
+];
+
+const YT_SEARCH = [
+ {t:"دروس الوحدة الخامسة — تانية بكالوريا", q:"Unit 5 The Greenhouse Effect شرح تانية بكالوريا انجليزي"},
+ {t:"الوحدة الخامسة — الصف الثاني الثانوي (المنهج القديم، للمقارنة فقط)", q:"شرح Unit 5 انجليزي تانية ثانوي"},
+ {t:"Reported speech بالعربي", q:"reported speech شرح بالعربي تانية ثانوي"},
+ {t:"Cause and effect connectors", q:"cause and effect connectors because of due to شرح"}
+];
+/* ============================================================
+   QUESTION BANK
+   كل سؤال مبني على محتوى الوحدة 5 من كتاب الوزارة.
+   لكل اختيار تفسير: ليه صح، أو ليه غلط.
+   ============================================================ */
+const SKILLS = {
+ "vocab-climate":"مفردات المناخ",
+ "vocab-energy":"مفردات الطاقة",
+ "vocab-egypt":"مفردات مشاريع مصر",
+ "vocab-youth":"مفردات الشباب والتحرّك",
+ "cause-effect":"تراكيب السبب والنتيجة",
+ "modals":"الأفعال الناقصة",
+ "adverbials":"ظروف الدرجة والتكرار",
+ "reported":"الكلام المنقول",
+ "reading51":"فهم نص 5.1",
+ "reading52":"فهم نص 5.2",
+ "reading54":"فهم نص 5.4",
+ "translation":"ترجمة"
+};
+
+const QUIZ = [
+/* ---------- مفردات: معاني ---------- */
+{id:"q1",type:"vocab",diff:"beginner",skill:"vocab-climate",q:"The ice sheets are melting <b>at an alarming rate</b>. What does the phrase mean?",
+ opts:[
+  {t:"They are melting at a speed that causes worry.",why:"صح. alarming = مقلق، rate = معدّل. الحاجة بتزيد بسرعة تخوّف."},
+  {t:"They are melting more slowly than before.",why:"غلط. الكلمة بتوصف سرعة مقلقة، مش بطء."},
+  {t:"They are melting only in winter.",why:"غلط. مفيش أي إشارة لوقت معيّن في العبارة."},
+  {t:"They are not melting at all.",why:"غلط. العبارة بتأكّد إن الدوبان حاصل وبسرعة كبيرة."}],
+ a:0,expl:"alarming rate = سرعة/معدّل مقلق. الكلمة بتوصف سرعة التغيّر، مش اتجاهه."},
+
+{id:"q2",type:"vocab",diff:"beginner",skill:"vocab-climate",q:"Which word means <b>the variety of plant and animal life</b>?",
+ opts:[
+  {t:"bleaching",why:"غلط. bleaching = فقدان اللون، وده نتيجة مش التنوّع نفسه."},
+  {t:"biodiversity",why:"صح. bio (حياة) + diversity (تنوّع) = تنوّع الحياة."},
+  {t:"acidification",why:"غلط. acidification = التحمّض، عملية كيميائية في المحيط."},
+  {t:"consensus",why:"غلط. consensus = إجماع، وده اتفاق بين الناس مش تنوّع بيولوجي."}],
+ a:1,expl:"التعريف ده هو تعريف الكتاب نفسه في تمرين المفردات ص146."},
+
+{id:"q3",type:"vocab",diff:"beginner",skill:"vocab-egypt",q:"<b>Sustainability</b> means…",
+ opts:[
+  {t:"meeting present needs without harming future generations",why:"صح. ده تعريف الكتاب بالحرف ص159."},
+  {t:"making as much profit as possible this year",why:"غلط. ده عكس الاستدامة: استهلاك كل حاجة دلوقتي."},
+  {t:"recycling plastic only",why:"غلط. إعادة التدوير جزء صغير من الاستدامة، مش تعريفها."},
+  {t:"keeping a company running without losses",why:"غلط. ده معنى اقتصادي للكلمة، مش المعنى البيئي اللي في الدرس."}],
+ a:0,expl:"خد بالك: sustainability في الدرس معناها بيئي — حقوق الأجيال الجاية."},
+
+{id:"q4",type:"vocab",diff:"inter",skill:"vocab-energy",q:"The biggest challenge of renewable energy is <b>intermittency</b>. This means…",
+ opts:[
+  {t:"it is too expensive to build",why:"غلط. ده تحدي تاني (التكلفة)، والدرس بيقول التكلفة بتقل."},
+  {t:"it does not produce power all the time",why:"صح. الشمس مش بتنوّر بالليل والرياح بتهدى، فالإنتاج بيتقطع."},
+  {t:"it produces too much pollution",why:"غلط. ده عكس المتجددة تمامًا؛ المتجددة أنضف."},
+  {t:"it needs too much land",why:"غلط. الأرض مش هي المشكلة اللي الكلمة بتوصفها."}],
+ a:1,expl:"intermittent = متقطّع. والحل اللي في البودكاست: battery storage."},
+
+{id:"q5",type:"vocab",diff:"inter",skill:"vocab-climate",q:"<b>Fertile</b> land is the opposite of … land.",
+ opts:[
+  {t:"arid",why:"صح. fertile = خصب وبيطلّع زرع، arid = جاف ومفيش مطر. الكتاب بيقابل بينهم في نفس الفقرة."},
+  {t:"coastal",why:"غلط. coastal = ساحلي، ومفيش تعارض بينه وبين الخصوبة."},
+  {t:"rural",why:"غلط. rural = ريفي، والريف ممكن يكون خصب."},
+  {t:"industrial",why:"غلط. صناعي مش ضد خصب في المعنى."}],
+ a:0,expl:"الفقرة الخامسة في 5.1: regions that were once fertile are becoming increasingly dry (arid)."},
+
+{id:"q6",type:"vocab",diff:"inter",skill:"vocab-egypt",q:"The 'Go Green' initiative aims to <b>raise awareness</b>. This means it wants to…",
+ opts:[
+  {t:"make people more aware and understanding of the issue",why:"صح. awareness = الوعي والفهم بموضوع معيّن."},
+  {t:"collect money from citizens",why:"غلط. ده fundraising مش awareness."},
+  {t:"build more factories",why:"غلط. ده هيزوّد الانبعاثات، عكس هدف المبادرة."},
+  {t:"stop people from recycling",why:"غلط. عكس هدف المبادرة اللي بيشجّع إعادة التدوير."}],
+ a:0,expl:"awareness = الوعي. التعريف من تمرين مفردات ص159."},
+
+/* ---------- مرادفات ---------- */
+{id:"q7",type:"syn",diff:"beginner",skill:"vocab-climate",q:"Choose the word closest in meaning to <b>consensus</b>.",
+ opts:[
+  {t:"disagreement",why:"غلط. دي عكس الكلمة بالظبط."},
+  {t:"general agreement",why:"صح. consensus = إجماع، اتفاق عام بين مجموعة."},
+  {t:"argument",why:"غلط. argument = جدال، والاتفاق عكس الجدال."},
+  {t:"prediction",why:"غلط. prediction = توقّع، مش اتفاق."}],
+ a:1,expl:"الكتاب: the scientific consensus is clear — يعني كل العلماء متفقين."},
+
+{id:"q8",type:"syn",diff:"inter",skill:"vocab-climate",q:"In the text, <b>intensity</b> is closest in meaning to…",
+ opts:[
+  {t:"frequency",why:"غلط. frequency = عدد المرات. intensity = القوة."},
+  {t:"strength",why:"صح. intensity = شدّة/قوة."},
+  {t:"duration",why:"غلط. duration = المدة الزمنية."},
+  {t:"location",why:"غلط. location = المكان، وملهاش علاقة."}],
+ a:1,expl:"الكتاب بيفرّق بين more frequent (أكتر تكرارًا) و more severe / greater intensity (أشدّ)."},
+
+{id:"q9",type:"syn",diff:"inter",skill:"vocab-youth",q:"Find the word in paragraph 1 of the 5.4 text that means <b>a strong will to finish a task</b>.",
+ opts:[
+  {t:"communication",why:"غلط. موجودة في النص بس معناها التواصل مش العزيمة."},
+  {t:"innovation",why:"غلط. innovation = ابتكار، قريبة من الفكرة بس مش معنى «إرادة»."},
+  {t:"determination",why:"صح. دي الكلمة اللي في النص: so much determination from young Egyptians."},
+  {t:"participation",why:"غلط. participation = مشاركة."}],
+ a:2,expl:"ده سؤال الكتاب بالحرف (ص164 سؤال A1)."},
+
+{id:"q10",type:"syn",diff:"inter",skill:"vocab-youth",q:"<b>Affordable</b> is closest in meaning to…",
+ opts:[
+  {t:"expensive",why:"غلط. دي عكس الكلمة."},
+  {t:"low-cost",why:"صح. affordable = سعره معقول، والنص بيستخدم low-cost كبديل."},
+  {t:"available",why:"غلط. available = متاح، وده مش عن السعر."},
+  {t:"advanced",why:"غلط. advanced = متقدّم تقنيًا."}],
+ a:1,expl:"سؤال بديل الكلمة في الكتاب (ص164) بيقبل low-cost و affordable."},
+
+{id:"q11",type:"syn",diff:"adv",skill:"vocab-energy",q:"<b>Achievable</b> means…",
+ opts:[
+  {t:"possible to reach",why:"صح. achievable = ممكن تحقيقه."},
+  {t:"impossible",why:"غلط. دي عكس الكلمة."},
+  {t:"expensive",why:"غلط. ملهاش علاقة بالسعر."},
+  {t:"already finished",why:"غلط. achievable عن المستقبل، مش عن حاجة خلصت."}],
+ a:0,expl:"من صندوق كلمات البودكاست ص152: a fully renewable grid is achievable."},
+
+{id:"q12",type:"syn",diff:"adv",skill:"vocab-climate",q:"<b>Irreversible</b> damage is damage that…",
+ opts:[
+  {t:"can be repaired easily",why:"غلط. ده reversible."},
+  {t:"cannot be changed back",why:"صح. ir- نفي + reversible = مش هينفع يترجّع."},
+  {t:"happens only in winter",why:"غلط. ملهاش علاقة بالوقت."},
+  {t:"affects only animals",why:"غلط. الضرر بيأثر على الناس والبيئة."}],
+ a:1,expl:"النص: the results could be disastrous and irreversible — يعني مفيش رجوع."},
+
+/* ---------- أضداد ---------- */
+{id:"q13",type:"ant",diff:"beginner",skill:"vocab-climate",q:"Choose the OPPOSITE of <b>fertile</b>.",
+ opts:[
+  {t:"productive",why:"غلط. productive قريبة من fertile مش عكسها."},
+  {t:"barren",why:"صح. barren = قاحل ما ينفعش للزرع، عكس خصب."},
+  {t:"rich",why:"غلط. rich soil = تربة غنية، ودي قريبة من fertile."},
+  {t:"humid",why:"غلط. humid = رطب، وده مش عكس خصب."}],
+ a:1,expl:"في الدرس: fertile ⟷ arid / barren."},
+
+{id:"q14",type:"ant",diff:"inter",skill:"vocab-energy",q:"Choose the OPPOSITE of <b>renewable</b>.",
+ opts:[
+  {t:"sustainable",why:"غلط. دي مرادفة، مش عكس."},
+  {t:"non-renewable",why:"صح. زي الفحم والبترول اللي بيخلصوا."},
+  {t:"clean",why:"غلط. clean قريبة من renewable."},
+  {t:"economic",why:"غلط. economic = اقتصادي، وده وصف مختلف تمامًا."}],
+ a:1,expl:"renewable ⟷ non-renewable / fossil."},
+
+{id:"q15",type:"ant",diff:"inter",skill:"vocab-climate",q:"Choose the OPPOSITE of <b>consensus</b>.",
+ opts:[
+  {t:"agreement",why:"غلط. دي معناها."},
+  {t:"dispute",why:"صح. dispute = خلاف، عكس الإجماع."},
+  {t:"evidence",why:"غلط. evidence = دليل."},
+  {t:"conclusion",why:"غلط. conclusion = استنتاج."}],
+ a:1,expl:"consensus ⟷ disagreement / dispute / controversy."},
+
+{id:"q16",type:"ant",diff:"adv",skill:"vocab-climate",q:"Choose the OPPOSITE of <b>arid</b>.",
+ opts:[
+  {t:"dry",why:"غلط. dry قريبة من arid."},
+  {t:"parched",why:"غلط. parched = نشفان جدًا، قريبة من arid."},
+  {t:"fertile",why:"صح. fertile = خصب ورطب بما يكفي للزرع."},
+  {t:"coastal",why:"غلط. coastal = ساحلي، ومش ضد الجفاف بالضرورة."}],
+ a:2,expl:"الزوج اللي الكتاب بيبنيه: fertile ⟷ arid."},
+
+/* ---------- ملء الفراغ بمفردات الوحدة ---------- */
+{id:"q17",type:"gap",diff:"beginner",skill:"vocab-climate",q:"Coral reefs are dying because of ocean warming and <b>______</b>.",
+ opts:[
+  {t:"bleaching",why:"غلط. bleaching نتيجة (فقدان اللون) مش السبب الكيميائي."},
+  {t:"acidification",why:"صح. النص بيقول: dying due to ocean warming and acidification."},
+  {t:"efficiency",why:"غلط. efficiency = كفاءة، وملهاش معنى هنا."},
+  {t:"awareness",why:"غلط. awareness = وعي، ومش سبب موت المرجان."}],
+ a:1,expl:"جملة من نص 5.1 حرفيًا (ص144)."},
+
+{id:"q18",type:"gap",diff:"beginner",skill:"vocab-egypt",q:"The Green Cities Programme includes waste <b>______</b>, clean transport and energy efficiency.",
+ opts:[
+  {t:"recycling",why:"صح. waste recycling = إعادة تدوير الزبالة."},
+  {t:"emissions",why:"غلط. emissions = انبعاثات، ومينفعش تتحط جنب waste بالمعنى ده."},
+  {t:"fraction",why:"غلط. fraction = جزء ضئيل."},
+  {t:"consensus",why:"غلط. consensus = إجماع."}],
+ a:0,expl:"من تمرين الاستماع ص159: waste recycling, clean transport, energy efficiency."},
+
+{id:"q19",type:"gap",diff:"inter",skill:"vocab-energy",q:"Advances in <b>______</b> storage are rapidly solving the intermittency problem.",
+ opts:[
+  {t:"battery",why:"صح. تخزين البطاريات هو الحل اللي ذكره البودكاست."},
+  {t:"turbine",why:"غلط. turbine مش بيخزّن كهربا."},
+  {t:"grid",why:"غلط. الشبكة بتنقل الكهربا مش بتخزّنها."},
+  {t:"investment",why:"غلط. الاستثمار بيساعد، بس اللي بيحل التقطّع تقنيًا هو التخزين."}],
+ a:0,expl:"صندوق كلمات البودكاست فيه battery، والملخّص بيقول advances in battery storage."},
+
+{id:"q20",type:"gap",diff:"inter",skill:"vocab-climate",q:"The poorest communities, who contribute the <b>______</b> to climate change, are often the hardest hit.",
+ opts:[
+  {t:"most",why:"غلط. النص بيقول العكس: هما أقل اللي بيساهموا."},
+  {t:"least",why:"صح. contribute the least — بيساهموا أقل، وبيتضرروا أكتر."},
+  {t:"fastest",why:"غلط. مفيش مقارنة بالسرعة هنا."},
+  {t:"cheapest",why:"غلط. مش معنى مناسب في السياق."}],
+ a:1,expl:"دي مفارقة الدرس: أقل الناس مسؤولية = أكتر الناس ضرر."},
+
+{id:"q21",type:"gap",diff:"inter",skill:"vocab-youth",q:"Farida started a Nile clean-up <b>______</b> with just five friends.",
+ opts:[
+  {t:"campaign",why:"صح. campaign = حملة منظّمة لهدف."},
+  {t:"consensus",why:"غلط. consensus = إجماع، ومش حاجة تبدأها مع أصحابك."},
+  {t:"fraction",why:"غلط. fraction = جزء."},
+  {t:"emission",why:"غلط. emission = انبعاث غاز."}],
+ a:0,expl:"من نص 5.4: she had started a Nile clean-up campaign with just five friends."},
+
+{id:"q22",type:"gap",diff:"adv",skill:"vocab-climate",q:"Every <b>______</b> of a degree matters, which is why action cannot wait.",
+ opts:[
+  {t:"fraction",why:"صح. كل جزء ضئيل من الدرجة بيفرق."},
+  {t:"intensity",why:"غلط. intensity = شدّة، ومينفعش تتحط بعد every بمعنى «جزء»."},
+  {t:"consensus",why:"غلط. consensus = إجماع."},
+  {t:"glacier",why:"غلط. glacier = نهر جليدي."}],
+ a:0,expl:"عبارة من آخر فقرة في 5.1."},
+
+{id:"q23",type:"gap",diff:"adv",skill:"vocab-energy",q:"Benban Solar Park is Egypt's <b>______</b> clean energy project.",
+ opts:[
+  {t:"flagship",why:"صح. flagship = المشروع الأهم والرائد."},
+  {t:"fossil",why:"غلط. fossil = أحفوري، وده عكس المشروع تمامًا."},
+  {t:"arid",why:"غلط. arid = جاف (وصف للأرض، مش للمشروع)."},
+  {t:"intermittent",why:"غلط. intermittent = متقطّع، ومش الوصف المقصود."}],
+ a:0,expl:"الكتاب بيوصف بنبان كـ Egypt's flagship clean energy project (ص150)."},
+
+/* ---------- السبب والنتيجة ---------- */
+{id:"q24",type:"grammar",diff:"beginner",skill:"cause-effect",q:"______ the planet is warming, glaciers are melting faster than ever.",
+ opts:[
+  {t:"Because of",why:"غلط. because of لازم بعدها اسم أو عبارة اسمية، وهنا فيه جملة كاملة (the planet is warming)."},
+  {t:"Since",why:"صح. since + جملة كاملة = سبب."},
+  {t:"Due to",why:"غلط. due to + اسم، مش جملة."},
+  {t:"Owing to",why:"غلط. owing to + اسم، مش جملة."}],
+ a:1,expl:"القاعدة: because / since / as + جملة كاملة. تمرين الكتاب ص147."},
+
+{id:"q25",type:"grammar",diff:"beginner",skill:"cause-effect",q:"Extreme heat ______ reducing crop yields in many parts of the world.",
+ opts:[
+  {t:"leads to",why:"صح. leads to + اسم أو V-ing (reducing)."},
+  {t:"because",why:"غلط. because بعدها جملة كاملة، وهنا مفيش فاعل."},
+  {t:"since",why:"غلط. since بعدها جملة كاملة."},
+  {t:"as a result",why:"غلط. as a result بيبدأ جملة جديدة، مش بيربط باسم بعديه."}],
+ a:0,expl:"leads to / results in / causes + noun phrase."},
+
+{id:"q26",type:"grammar",diff:"beginner",skill:"cause-effect",q:"______ changing rainfall patterns, many fertile regions are becoming arid.",
+ opts:[
+  {t:"Because",why:"غلط. because بعدها جملة كاملة، وهنا بعدها عبارة اسمية."},
+  {t:"Owing to",why:"صح. owing to + عبارة اسمية = بسبب."},
+  {t:"Therefore",why:"غلط. therefore نتيجة، ومينفعش تبدأ سبب."},
+  {t:"Consequently",why:"غلط. consequently نتيجة كمان."}],
+ a:1,expl:"تمرين الكتاب A ص148 — الترتيب: Since · leads to · Owing to · Consequently · Because of."},
+
+{id:"q27",type:"grammar",diff:"inter",skill:"cause-effect",q:"Habitats are shifting and temperatures are changing. ______, many species struggle to adapt.",
+ opts:[
+  {t:"Consequently",why:"صح. نتيجة، وبيبدأ جملة جديدة بفاصلة."},
+  {t:"Because of",why:"غلط. محتاج اسم بعده، ومش بيبدأ جملة كده."},
+  {t:"Since",why:"غلط. since بيربط جملتين، مش بيبدأ نتيجة لوحده."},
+  {t:"Due to",why:"غلط. due to + اسم."}],
+ a:0,expl:"as a result / consequently / therefore = نتيجة، وبيبدأوا جملة جديدة."},
+
+{id:"q28",type:"grammar",diff:"inter",skill:"cause-effect",q:"______ human activity, we are entering the sixth mass extinction event.",
+ opts:[
+  {t:"Because",why:"غلط. بعدها عبارة اسمية (human activity) مش جملة."},
+  {t:"Because of",why:"صح. because of + عبارة اسمية."},
+  {t:"Therefore",why:"غلط. therefore مش بيربط باسم بعده."},
+  {t:"As a result",why:"غلط. as a result بيبدأ جملة نتيجة، مش بياخد اسم بعده."}],
+ a:1,expl:"آخر فراغ في تمرين الكتاب ص148."},
+
+{id:"q29",type:"grammar",diff:"adv",skill:"cause-effect",q:"Which sentence is grammatically correct?",
+ opts:[
+  {t:"Because of the ice melts, sea levels rise.",why:"غلط. because of + جملة كاملة = خطأ شائع جدًا."},
+  {t:"Because the ice melts, sea levels rise.",why:"صح. because + جملة كاملة."},
+  {t:"Because of the ice is melting, sea levels rise.",why:"غلط. نفس الغلطة: جملة بعد because of."},
+  {t:"Due to the ice melts, sea levels rise.",why:"غلط. due to محتاج اسم أو عبارة اسمية."}],
+ a:1,expl:"أشهر غلطة في الوحدة: because of + جملة."},
+
+{id:"q30",type:"grammar",diff:"adv",skill:"cause-effect",q:"Rising temperatures ______ more intense hurricanes.",
+ opts:[
+  {t:"result from",why:"غلط. result from = ينتج عن (السبب بعدها)، والجملة عايزة العكس."},
+  {t:"result in",why:"صح. result in = يؤدّي إلى + اسم."},
+  {t:"because",why:"غلط. because بعدها جملة كاملة."},
+  {t:"owing to",why:"غلط. owing to معناها «بسبب» وبتعكس اتجاه السبب."}],
+ a:1,expl:"result in = leads to. و result from = بييجي من. الاتجاه مهم."},
+
+/* ---------- الأفعال الناقصة ---------- */
+{id:"q31",type:"grammar",diff:"beginner",skill:"modals",q:"Wind farms ______ (ability) generate enough electricity to power entire regions.",
+ opts:[
+  {t:"can",why:"صح. can = قدرة/إمكانية، والسؤال بيقول ability."},
+  {t:"should",why:"غلط. should نصيحة، مش قدرة."},
+  {t:"must",why:"غلط. must ضرورة/إلزام، ومش ده المطلوب."},
+  {t:"might",why:"غلط. might احتمال ضعيف، ومش بيوصف القدرة."}],
+ a:0,expl:"كلمة ability في السؤال = can / could."},
+
+{id:"q32",type:"grammar",diff:"beginner",skill:"modals",q:"Governments ______ (recommendation) invest more in renewable energy.",
+ opts:[
+  {t:"could",why:"غلط. could إمكانية، والكتاب عايز نصيحة هنا."},
+  {t:"should",why:"صح. should = نصيحة/توصية."},
+  {t:"might",why:"غلط. might احتمال، مش توصية."},
+  {t:"can",why:"غلط. can قدرة، مش توصية."}],
+ a:1,expl:"recommendation / advice = should / ought to."},
+
+{id:"q33",type:"grammar",diff:"inter",skill:"modals",q:"Electric vehicles ______ (possibility) become the global standard, although this is not certain.",
+ opts:[
+  {t:"must",why:"غلط. must قاطع، والجملة بتقول مش مؤكد."},
+  {t:"should",why:"غلط. should توصية مش احتمال."},
+  {t:"may",why:"صح. may = احتمال غير مؤكد، ومتوافق مع «not certain»."},
+  {t:"can",why:"غلط. can قدرة، مش احتمال."}],
+ a:2,expl:"possibility + not certain ⟸ may / might. تمرين الكتاب ص154."},
+
+{id:"q34",type:"grammar",diff:"inter",skill:"modals",q:"Schools ______ (recommendation) consider installing solar panels.",
+ opts:[
+  {t:"must",why:"غلط. must أقوى من توصية، والكتاب عايز recommendation."},
+  {t:"should",why:"صح. should = توصية."},
+  {t:"might",why:"غلط. might احتمال."},
+  {t:"could",why:"غلط. could إمكانية، وممكن تتحمل معنى اقتراح بس مش الأدق لتوصية."}],
+ a:1,expl:"آخر سؤال في تمرين الأفعال الناقصة ص155."},
+
+{id:"q35",type:"grammar",diff:"adv",skill:"modals",q:"Which sentence is WRONG?",
+ opts:[
+  {t:"Battery storage may solve the problem of intermittency.",why:"الجملة دي سليمة (may + مصدر)، فهي مش الإجابة."},
+  {t:"Governments must investing in clean energy now.",why:"صح إنها الجملة الغلط: الأفعال الناقصة مش بتاخد -ing. الصح must invest."},
+  {t:"Solar energy could power entire cities by 2050.",why:"الجملة دي سليمة (could + مصدر)، فهي مش الإجابة."},
+  {t:"Households should switch to renewable energy.",why:"الجملة دي سليمة (should + مصدر)، فهي مش الإجابة."}],
+ a:1,expl:"الأفعال الناقصة مش بتاخد -ing ولا -s ولا -ed. الصح: must invest."},
+
+{id:"q36",type:"grammar",diff:"adv",skill:"modals",q:"In a scientific text, which modal keeps the claim most careful (hedged)?",
+ opts:[
+  {t:"must",why:"غلط. must قاطع جدًا، والعلم بيتحفّظ."},
+  {t:"will",why:"غلط. will تأكيد قوي، مش تحوّط."},
+  {t:"may",why:"صح. may/might بتدّي احتمال، وده اللي النصوص العلمية بتستخدمه."},
+  {t:"can",why:"غلط. can قدرة، مش تحوّط."}],
+ a:2,expl:"تعليمة الكتاب في المنشور: avoid stating everything as absolute fact."},
+
+/* ---------- ظروف ---------- */
+{id:"q37",type:"grammar",diff:"beginner",skill:"adverbials",q:"Egypt has ______ reduced its reliance on fossil fuels. (degree)",
+ opts:[
+  {t:"significantly",why:"صح. ظرف درجة = بيقول إلى أي مدى."},
+  {t:"regularly",why:"غلط. regularly ظرف تكرار (كل قد إيه)، مش درجة."},
+  {t:"rarely",why:"غلط. rarely تكرار، وكمان بيقلل المعنى."},
+  {t:"currently",why:"غلط. currently ظرف وقت/موقف."}],
+ a:0,expl:"degree: significantly · greatly · largely · considerably · slightly."},
+
+{id:"q38",type:"grammar",diff:"beginner",skill:"adverbials",q:"The Green Cities Programme ______ funds recycling in Cairo. (frequency)",
+ opts:[
+  {t:"largely",why:"غلط. largely ظرف درجة."},
+  {t:"regularly",why:"صح. ظرف تكرار = بيقول كل قد إيه."},
+  {t:"arguably",why:"غلط. arguably ظرف يقين/موقف."},
+  {t:"slightly",why:"غلط. slightly ظرف درجة."}],
+ a:1,expl:"frequency: consistently · regularly · rarely · frequently."},
+
+{id:"q39",type:"grammar",diff:"inter",skill:"adverbials",q:"______, individual action alone is not enough to solve the crisis.",
+ opts:[
+  {t:"Slightly",why:"غلط. slightly درجة، ومش منطقي في أول جملة زي دي."},
+  {t:"Clearly",why:"صح. ظرف يقين بيعبّر عن موقف الكاتب."},
+  {t:"Rarely",why:"غلط. rarely تكرار، ومش مناسب هنا."},
+  {t:"Greatly",why:"غلط. greatly درجة، ومش بيتحط في بداية الجملة كده."}],
+ a:1,expl:"certainty/stance: clearly · undoubtedly · arguably · currently · generally."},
+
+{id:"q40",type:"grammar",diff:"adv",skill:"adverbials",q:"Which sentence uses a frequency adverbial?",
+ opts:[
+  {t:"Egypt has largely changed its energy mix.",why:"غلط. largely = درجة."},
+  {t:"Egypt is increasingly investing in clean energy.",why:"صح. increasingly = تكرار/استمرارية في الزيادة."},
+  {t:"Clearly, the transition is economic.",why:"غلط. clearly = يقين."},
+  {t:"Solar costs fell considerably.",why:"غلط. considerably = درجة."}],
+ a:1,expl:"الكتاب بيعطي increasingly كمثال على التكرار في ص160."},
+
+/* ---------- الكلام المنقول ---------- */
+{id:"q41",type:"reported",diff:"beginner",skill:"reported",q:"She said, \"I have never seen so much determination.\" ⟸ She said that she ______ so much determination.",
+ opts:[
+  {t:"has never seen",why:"غلط. مع said (ماضي) لازم تراجع الزمن."},
+  {t:"had never seen",why:"صح. present perfect ⟸ past perfect."},
+  {t:"never saw",why:"غلط. مش التراجع الصح هنا؛ النص بيستخدم had never seen."},
+  {t:"was never seeing",why:"غلط. صيغة غير صحيحة هنا."}],
+ a:1,expl:"ده نص الكتاب بالحرف: she had never seen so much determination."},
+
+{id:"q42",type:"reported",diff:"beginner",skill:"reported",q:"He told ______ that his team had designed a low-cost solar water heater.",
+ opts:[
+  {t:"that",why:"غلط. told لازم بعدها مفعول (الشخص اللي اتقاله)."},
+  {t:"the audience",why:"صح. told + مفعول + that."},
+  {t:"to the audience",why:"غلط. مش told to، الصح told + مفعول مباشر."},
+  {t:"saying",why:"غلط. مفيش تركيب كده."}],
+ a:1,expl:"أشهر غلطة: told that بدون مفعول."},
+
+{id:"q43",type:"reported",diff:"inter",skill:"reported",q:"\"Can the device reduce the bill?\" ⟸ He explained that the device ______ reduce the bill.",
+ opts:[
+  {t:"can",why:"غلط. can ⟸ could في الكلام المنقول."},
+  {t:"could",why:"صح. can بترجع لـ could."},
+  {t:"will",why:"غلط. مفيش will في الأصل."},
+  {t:"must",why:"غلط. معنى مختلف تمامًا."}],
+ a:1,expl:"من النص: he explained that the device could reduce a family's electricity bill."},
+
+{id:"q44",type:"reported",diff:"inter",skill:"reported",q:"\"Is the technology affordable?\" ⟸ A journalist asked him ______ the technology was affordable.",
+ opts:[
+  {t:"that",why:"غلط. that للسؤال اللي بأداة استفهام، مش للسؤال بنعم/لا."},
+  {t:"whether",why:"صح. سؤال بدون أداة استفهام ⟸ whether / if."},
+  {t:"what",why:"غلط. what للسؤال المفتوح مش لسؤال نعم/لا."},
+  {t:"if that",why:"غلط. تركيب غير صحيح."}],
+ a:1,expl:"من النص: a journalist asked him whether the technology was affordable."},
+
+{id:"q45",type:"reported",diff:"inter",skill:"reported",q:"\"The river is changing rapidly.\" ⟸ She warned that the river ______ rapidly.",
+ opts:[
+  {t:"is changing",why:"غلط. مضارع مستمر ⟸ ماضي مستمر."},
+  {t:"was changing",why:"صح. التراجع الصح."},
+  {t:"has changed",why:"غلط. مش التحويل الصح للمستمر."},
+  {t:"will change",why:"غلط. بتغيّر المعنى."}],
+ a:1,expl:"من نص 5.4: she warned that the river was changing rapidly."},
+
+{id:"q46",type:"reported",diff:"adv",skill:"reported",q:"\"Take action, however small.\" ⟸ She encouraged everyone ______ action.",
+ opts:[
+  {t:"take",why:"غلط. بعد encourage + مفعول بنحتاج to."},
+  {t:"to take",why:"صح. encourage + مفعول + to + مصدر."},
+  {t:"taking",why:"غلط. مش التركيب الصح بعد encourage."},
+  {t:"that take",why:"غلط. تركيب غلط."}],
+ a:1,expl:"الأمر في الكلام المنقول بيتحول لـ to + مصدر مع أفعال زي encourage / tell / ask."},
+
+{id:"q47",type:"reported",diff:"adv",skill:"reported",q:"\"I started the campaign last year.\" ⟸ She said she ______ the campaign the year before.",
+ opts:[
+  {t:"started",why:"غلط. ممكن تتحمل في حالات نادرة، بس التراجع المطلوب هنا مش سليم."},
+  {t:"had started",why:"صح. past simple ⟸ past perfect، و last year ⟸ the year before."},
+  {t:"has started",why:"غلط. مفيش تراجع."},
+  {t:"was starting",why:"غلط. بيغيّر المعنى لحدث مستمر."}],
+ a:1,expl:"past simple ⟸ past perfect + تغيير الظرف الزمني."},
+
+{id:"q48",type:"reported",diff:"adv",skill:"reported",q:"Which is the correct reported form of: \"The solutions are already being developed.\"",
+ opts:[
+  {t:"She added that the solutions are already being developed.",why:"غلط. مفيش تراجع للزمن."},
+  {t:"She added that the solutions were already being developed.",why:"صح. present ⟸ past، والمبني للمجهول بيفضل زي ما هو."},
+  {t:"She added that the solutions had already being developed.",why:"غلط. had being صيغة غير صحيحة."},
+  {t:"She added the solutions were developed already.",why:"غلط. بتغيّر المعنى (مستمر ⟸ تام)."}],
+ a:1,expl:"جملة من نص 5.4 نفسه."},
+
+/* ---------- فهم المقروء ---------- */
+{id:"q49",type:"reading",diff:"beginner",skill:"reading51",q:"According to the 5.1 text, what does the term 'greenhouse effect' refer to?",
+ opts:[
+  {t:"plants growing inside a greenhouse",why:"غلط. ده المعنى الحرفي، مش المعنى العلمي في النص."},
+  {t:"the trapping of heat in the atmosphere",why:"صح. هامش الكتاب نفسه بيقول: heat is trapped by CO₂ and other gases."},
+  {t:"a reduction in air pollution",why:"غلط. العكس تقريبًا: الغازات دي هي المشكلة."},
+  {t:"the cooling of the Earth's surface",why:"غلط. النص بيتكلم عن تسخين مش تبريد."}],
+ a:1,expl:"سؤال الكتاب ص145 A1."},
+
+{id:"q50",type:"reading",diff:"beginner",skill:"reading51",q:"According to the text, which group is most at risk from food insecurity?",
+ opts:[
+  {t:"Arctic communities",why:"غلط. القطب اتذكر في سياق ذوبان الجليد مش الأكل."},
+  {t:"The world's poorest communities",why:"صح. النص: the poorest communities … are often the hardest hit."},
+  {t:"Island nations",why:"غلط. الجزر اتذكرت في سياق ارتفاع منسوب البحر."},
+  {t:"Coral reef ecosystems",why:"غلط. دي نظام بيئي مش مجموعة بشرية."}],
+ a:1,expl:"سؤال الكتاب ص145 A2."},
+
+{id:"q51",type:"reading",diff:"inter",skill:"reading51",q:"\"Sea levels are currently falling around the world.\" Is this True, False or Not Given?",
+ opts:[
+  {t:"True",why:"غلط. النص قال العكس بالحرف: sea levels are rising."},
+  {t:"False",why:"صح. النص بيناقض العبارة، فالحكم False مش Not Given."},
+  {t:"Not Given",why:"غلط. Not Given لما النص ما يتكلمش عن الموضوع. هنا النص قال العكس، فالحكم False."},
+  {t:"It depends on the region",why:"غلط. النص عام ومفيش استثناءات."}],
+ a:1,expl:"الفرق بين False و Not Given أهم مهارة في سؤال T/F/NG."},
+
+{id:"q52",type:"reading",diff:"inter",skill:"reading51",q:"Which phrase in the text means 'the situation is serious and time is running out'?",
+ opts:[
+  {t:"the scientific consensus is clear",why:"غلط. دي عن اتفاق العلماء، مش عن ضيق الوقت."},
+  {t:"the window for action is narrowing",why:"صح. نافذة العمل بتضيق = الوقت بيخلص."},
+  {t:"disastrous and irreversible",why:"غلط. دي بتوصف النتايج، مش الوقت."},
+  {t:"the rain forests of the sea",why:"غلط. دي وصف للشعاب المرجانية."}],
+ a:1,expl:"سؤال الكتاب ص146 C3."},
+
+{id:"q53",type:"reading",diff:"inter",skill:"reading54",q:"Which detail shows that Omar's idea is affordable for many families?",
+ opts:[
+  {t:"It was presented at a conference.",why:"غلط. العرض في مؤتمر مش دليل على السعر."},
+  {t:"It uses solar energy.",why:"غلط. استخدام الطاقة الشمسية مش دليل على التكلفة."},
+  {t:"It can reduce electricity bills.",why:"غلط. ده فايدة، بس مش دليل على إن سعره رخيص."},
+  {t:"The materials cost less than 3000 Egyptian pounds.",why:"صح. رقم محدّد عن التكلفة — وده الدليل المطلوب."}],
+ a:3,expl:"سؤال الكتاب ص164 A2. الرقم هو الدليل، مش الوصف العام."},
+
+{id:"q54",type:"reading",diff:"inter",skill:"reading54",q:"Which of these does the 5.4 text suggest young activists are NOT doing?",
+ opts:[
+  {t:"Using innovation and technology",why:"غلط. عمر طه مثال واضح على الابتكار."},
+  {t:"Organizing community campaigns",why:"غلط. فريدة عملت حملة تنظيف النيل."},
+  {t:"Ignoring environmental problems",why:"صح. النص كله عكس كده — دي الحاجة الوحيدة اللي مش بيعملوها."},
+  {t:"Working with community volunteers",why:"غلط. الحملة وصلت لأكتر من 200 متطوّع."}],
+ a:2,expl:"سؤال الكتاب ص164 A3 — لاحظ كلمة NOT."},
+
+{id:"q55",type:"reading",diff:"adv",skill:"reading54",q:"What evidence does Farida give that young people can make a difference?",
+ opts:[
+  {t:"She said the river was changing rapidly.",why:"غلط. ده التحذير، مش الدليل على القدرة على التغيير."},
+  {t:"Her campaign grew from five friends to over two hundred volunteers in a year.",why:"صح. ده الدليل الرقمي على إن التغيير حصل فعلًا."},
+  {t:"She is sixteen years old.",why:"غلط. السن معلومة، مش دليل."},
+  {t:"Ms. Karim praised the delegates.",why:"غلط. ده كلام الأستاذة كريم مش دليل فريدة."}],
+ a:1,expl:"سؤال الكتاب ص165 C3: التحذير + الدليل. الدليل = الأرقام."},
+
+{id:"q56",type:"reading",diff:"adv",skill:"reading52",q:"Why is the energy transition described as 'no longer just an environmental choice but an economic one'?",
+ opts:[
+  {t:"Because renewable energy is now cheaper than fossil fuels in many countries.",why:"صح. الفكرة إن التحوّل بقى مربح، فبقى قرار اقتصادي كمان."},
+  {t:"Because governments have all agreed to 100% renewables by 2050.",why:"غلط. العبارة دي مذكورة في الاختيارات الغلط في الكتاب — مفيش إجماع حكومي."},
+  {t:"Because wind turbines are beautiful.",why:"غلط. ملهاش علاقة."},
+  {t:"Because fossil fuels are running out tomorrow.",why:"غلط. مفيش كلام عن نضوب فوري."}],
+ a:0,expl:"الملخّص في ص152-153 + الاختيار الصح في تمرين B رقم 1."},
+
+/* ---------- ترجمة ---------- */
+{id:"q57",type:"translation",diff:"beginner",skill:"translation",q:"«الطاقة المتجددة بقت أرخص من الوقود الأحفوري في دول كتير.» — اختار الترجمة الصح.",
+ opts:[
+  {t:"Renewable energy is now cheaper than fossil fuels in many countries.",why:"صح. cheaper than + many countries = أدق ترجمة."},
+  {t:"Renewable energy will be expensive than fossil fuels in many countries.",why:"غلط. expensive مش comparative، و will بتغيّر الزمن."},
+  {t:"Renewable energy is now more expensive than fossil fuels.",why:"غلط. ده عكس المعنى تمامًا."},
+  {t:"Fossil fuels are now cheaper than renewable energy in many countries.",why:"غلط. قلبت المقارنة."}],
+ a:0,expl:"نفس جملة الكتاب في تمرين الاستماع B رقم 1."},
+
+{id:"q58",type:"translation",diff:"inter",skill:"translation",q:"«بسبب ارتفاع درجات الحرارة، الأعاصير بقت أشدّ.»",
+ opts:[
+  {t:"Because rising temperatures, hurricanes are becoming more intense.",why:"غلط. ناقص of بعد because."},
+  {t:"Because of rising temperatures, hurricanes are becoming more intense.",why:"صح. because of + عبارة اسمية."},
+  {t:"Because of rising temperatures rise, hurricanes become intense.",why:"غلط. جملة مكرّرة وغير سليمة."},
+  {t:"Therefore rising temperatures, hurricanes are more intense.",why:"غلط. therefore مش رابط سبب."}],
+ a:1,expl:"ترجمة صحيحة + قاعدة الدرس: because of + اسم."},
+
+{id:"q59",type:"translation",diff:"adv",skill:"translation",q:"«قالت إنها بدأت الحملة مع خمسة أصدقاء فقط.»",
+ opts:[
+  {t:"She said that she started the campaign with just five friends.",why:"غلط. ممكن تتحمل، بس الأفضل والأدق في سياق الدرس التراجع."},
+  {t:"She said that she had started the campaign with just five friends.",why:"صح. said + past perfect = التراجع الصح."},
+  {t:"She said me that she started the campaign with five friends.",why:"غلط. said me تركيب غلط (الصح told me)."},
+  {t:"She told that she had started the campaign.",why:"غلط. told محتاج مفعول."}],
+ a:1,expl:"جملة من نص 5.4 + قاعدة التراجع."},
+
+{id:"q60",type:"translation",diff:"adv",skill:"translation",q:"«كل جزء ضئيل من الدرجة بيفرق.»",
+ opts:[
+  {t:"Every fraction of a degree matters.",why:"صح. ترجمة مباشرة وسليمة."},
+  {t:"Every fraction of a degree is mattered.",why:"غلط. matter فعل لازم، مش بيتحول لمبني للمجهول."},
+  {t:"All fractions of degree are matter.",why:"غلط. تركيب غلط."},
+  {t:"Every fraction from a degree is important for matters.",why:"غلط. ركيكة وبتغيّر المعنى."}],
+ a:0,expl:"عبارة من آخر فقرة في 5.1."},
+
+/* ---------- مستوى الامتحان ---------- */
+{id:"q61",type:"vocab",diff:"exam",skill:"vocab-climate",q:"Choose the correct word: The ______ of the storm forced thousands of families to leave their homes.",
+ opts:[
+  {t:"intensity",why:"صح. intensity = شدّة/قوة العاصفة."},
+  {t:"fraction",why:"غلط. fraction = جزء ضئيل، ومش بيوصف قوة العاصفة."},
+  {t:"consensus",why:"غلط. consensus = إجماع بين مجموعة ناس."},
+  {t:"efficiency",why:"غلط. efficiency = كفاءة في الأداء."}],
+ a:0,expl:"intensity = the strength or degree of something (تعريف الكتاب ص146)."},
+
+{id:"q62",type:"grammar",diff:"exam",skill:"cause-effect",q:"Which sentence best combines the two ideas? «Temperatures rose. Coral reefs bleached.»",
+ opts:[
+  {t:"Because temperatures rose, coral reefs bleached.",why:"صح. سبب + نتيجة بجملة كاملة."},
+  {t:"Because of temperatures rose, coral reefs bleached.",why:"غلط. because of + جملة."},
+  {t:"Temperatures rose, because coral reefs bleached.",why:"غلط. عكس اتجاه السبب."},
+  {t:"Temperatures rose owing to coral reefs bleached.",why:"غلط. owing to + جملة."}],
+ a:0,expl:"اتجاه السبب + صحة الرابط."},
+
+{id:"q63",type:"reading",diff:"exam",skill:"reading51",q:"Which statement is supported by the 5.1 text?",
+ opts:[
+  {t:"Climate change affects rich and poor communities equally.",why:"غلط. النص بيقول أفقر المجتمعات بتتضرر أكتر."},
+  {t:"Scientists disagree about whether humans cause climate change.",why:"غلط. النص بيقول the scientific consensus is clear."},
+  {t:"Some effects of climate change are already happening now.",why:"صح. النص: the effects are already being felt across the planet."},
+  {t:"Sea levels will definitely rise by exactly one metre.",why:"غلط. النص بيقول could rise by up to one meter — احتمال، مش تأكيد."}],
+ a:2,expl:"خد بالك من الفرق بين «بتحصل دلوقتي» و«هتحصل في المستقبل»."},
+
+{id:"q64",type:"reported",diff:"exam",skill:"reported",q:"A student reports: «Ms. Karim said Egypt was specially positioned to lead.» What was her actual idea?",
+ opts:[
+  {t:"Egypt is not ready to lead.",why:"غلط. ده عكس المعنى."},
+  {t:"Egypt has a special position that makes it able to lead environmental innovation in Africa.",why:"صح. ده معنى specially positioned."},
+  {t:"Egypt should copy other African countries.",why:"غلط. مفيش كلام عن التقليد."},
+  {t:"Egypt will lead only if other countries help.",why:"غلط. مش موجود في النص."}],
+ a:1,expl:"من آخر فقرة في نص 5.4."},
+
+{id:"q65",type:"vocab",diff:"exam",skill:"vocab-energy",q:"Which sentence uses <b>economic</b> correctly?",
+ opts:[
+  {t:"This car is very economic on fuel.",why:"غلط. هنا الصح economical (موفّر)."},
+  {t:"The transition has become an economic necessity.",why:"صح. economic = اقتصادي، متعلق بالاقتصاد."},
+  {t:"She is economic with her time.",why:"غلط. الصح economical with her time."},
+  {t:"It was an economic price.",why:"غلط. الصح an economical price."}],
+ a:1,expl:"economic = اقتصادي · economical = موفّر. فرق بيجي في الامتحان."},
+
+{id:"q66",type:"gap",diff:"exam",skill:"vocab-egypt",q:"Success depends not only on governments but also on ______, who must change their daily habits.",
+ opts:[
+  {t:"delegates",why:"غلط. delegates = مندوبو مؤتمر، مش المواطنين عمومًا."},
+  {t:"individuals",why:"صح. النص/البودكاست بيقول النجاح بيعتمد على الأفراد كمان."},
+  {t:"emissions",why:"غلط. emissions مش بشر."},
+  {t:"initiatives",why:"غلط. المبادرات مش بتغيّر عادات يومية بنفسها."}],
+ a:1,expl:"من تمرين الاستماع ص159 فراغ 6."}
+];
+/* ============================================================
+   APP ENGINE
+   ============================================================ */
+const KEY = "u5en_v1";
+const DAY = 864e5;
+const SRS = [0, 1, 2, 4, 8, 16];
+
+const DEFAULT_STATE = {
+  v: 1, lessons: {}, words: {}, quiz: { n: 0, ok: 0, bySkill: {} },
+  days: {}, badges: {}, wrong: [], sound: true, seenIntro: false
+};
+
+let S = load();
+let view = { name: "home" };
+let session = null;
+
+function load() {
+  try {
+    const raw = localStorage.getItem(KEY);
+    if (!raw) return JSON.parse(JSON.stringify(DEFAULT_STATE));
+    const s = JSON.parse(raw);
+    return Object.assign(JSON.parse(JSON.stringify(DEFAULT_STATE)), s);
+  } catch (e) { return JSON.parse(JSON.stringify(DEFAULT_STATE)); }
+}
+function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+
+function dayKey(d) {
+  d = d || new Date();
+  const p = n => String(n).padStart(2, "0");
+  return d.getFullYear() + "-" + p(d.getMonth() + 1) + "-" + p(d.getDate());
+}
+function daysAgo(n) { const d = new Date(); d.setDate(d.getDate() - n); return dayKey(d); }
+
+function streak() {
+  let n = 0;
+  for (let i = 0; i < 400; i++) {
+    const k = daysAgo(i);
+    if (S.days[k]) n++;
+    else if (i === 0) continue; // اليوم ممكن لسه مافيهوش نشاط
+    else break;
+  }
+  return n;
+}
+function bumpDay() {
+  const k = dayKey();
+  S.days[k] = (S.days[k] || 0) + 1;
+  save();
+}
+
+function wordMastered(w) { return w && w.box >= 3; }
+function dueWords() {
+  const now = Date.now();
+  return VOCAB.filter(v => {
+    const w = S.words[v.id];
+    if (!w) return true;              // لسه ما اتعرضتش
+    if (w.box >= 5) return false;     // اتقنت
+    return (w.due || 0) <= now;
+  });
+}
+function masteredCount() { return VOCAB.filter(v => wordMastered(S.words[v.id])).length; }
+function lessonsDone() { return LESSONS.filter(l => S.lessons[l.id]).length; }
+function unitProgress() {
+  const l = lessonsDone() / LESSONS.length;
+  const w = masteredCount() / VOCAB.length;
+  const q = Math.min(S.quiz.n, 60) / 60;
+  return Math.round((l * 0.45 + w * 0.35 + q * 0.20) * 100);
+}
+function accuracy() {
+  if (!S.quiz.n) return 0;
+  return Math.round((S.quiz.ok / S.quiz.n) * 100);
+}
+function weakSkills() {
+  return Object.keys(S.quiz.bySkill)
+    .map(k => ({ k, ...S.quiz.bySkill[k] }))
+    .filter(x => x.n >= 2 && x.ok / x.n < 0.7)
+    .sort((a, b) => a.ok / a.n - b.ok / b.n);
+}
+
+/* ---------- badges ---------- */
+const BADGES = [
+  { id: "first", em: "🌱", ar: "أول كلمة", test: () => Object.keys(S.words).length >= 1 },
+  { id: "s3", em: "🔥", ar: "٣ أيام متتالية", test: () => streak() >= 3 },
+  { id: "l4", em: "📘", ar: "٤ دروس", test: () => LESSONS.filter(l => l.id !== "gram" && S.lessons[l.id]).length >= 4 },
+  { id: "q30", em: "🎯", ar: "٣٠ إجابة صح", test: () => S.quiz.ok >= 30 },
+  { id: "w20", em: "🧠", ar: "٢٠ كلمة متقنة", test: () => masteredCount() >= 20 },
+  { id: "perf", em: "⚡", ar: "جلسة كاملة صح", test: () => !!S.badges.perf },
+  { id: "exam", em: "🏅", ar: "امتحان شامل", test: () => !!S.badges.exam },
+  { id: "all", em: "🌍", ar: "الوحدة كاملة", test: () => unitProgress() >= 90 }
+];
+function checkBadges() {
+  let gained = null;
+  BADGES.forEach(b => {
+    if (!S.badges[b.id] && b.test()) { S.badges[b.id] = true; gained = b; }
+  });
+  if (gained) { save(); toast("شهادة جديدة: " + gained.em + " " + gained.ar); }
+}
+
+/* ---------- helpers ---------- */
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+function toast(msg) {
+  const t = $("#toast");
+  t.textContent = msg; t.classList.add("show");
+  clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove("show"), 2300);
+}
+function ring(pct, size, label) {
+  const r = (size - 10) / 2, c = 2 * Math.PI * r;
+  const off = c - (Math.min(100, Math.max(0, pct)) / 100) * c;
+  return '<div class="ring" style="width:' + size + 'px;height:' + size + 'px">' +
+    '<svg width="' + size + '" height="' + size + '"><circle class="track" cx="' + size / 2 + '" cy="' + size / 2 + '" r="' + r + '" fill="none" stroke-width="7"/>' +
+    '<circle class="bar" cx="' + size / 2 + '" cy="' + size / 2 + '" r="' + r + '" fill="none" stroke-width="7" stroke-dasharray="' + c + '" stroke-dashoffset="' + off + '"/></svg>' +
+    '<div class="mid"><b>' + pct + '<span style="font-size:12px">%</span></b><span>' + (label || "") + '</span></div></div>';
+}
+
+/* ---------- speech ---------- */
+let voices = [];
+function loadVoices() { voices = window.speechSynthesis ? speechSynthesis.getVoices() : []; }
+if (window.speechSynthesis) {
+  loadVoices();
+  speechSynthesis.onvoiceschanged = loadVoices;
+}
+function speak(text) {
+  if (!S.sound) { toast("الصوت مقفول — دوس على أيقونة السماعة فوق"); return; }
+  if (!window.speechSynthesis) { toast("جهازك مش بيدعم النطق الآلي"); return; }
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = "en-GB"; u.rate = 0.9;
+  const v = voices.find(x => /en-GB|en-US|en_GB|en_US/.test(x.lang) && /female|Samantha|Google|Zira|Daniel/i.test(x.name)) || voices.find(x => /^en/i.test(x.lang));
+  if (v) u.voice = v;
+  speechSynthesis.cancel(); speechSynthesis.speak(u);
+}
+
+/* ---------- router ---------- */
+function go(hash) { location.hash = hash; }
+window.addEventListener("hashchange", route);
+
+function route() {
+  const h = (location.hash || "#/home").replace(/^#\/?/, "");
+  const parts = h.split("/");
+  const name = parts[0] || "home";
+  view = { name, arg: parts[1], arg2: parts[2] };
+  render();
+  window.scrollTo({ top: 0, behavior: "instant" in window ? "instant" : "auto" });
+}
+function render() {
+  const app = $("#app");
+  let html = "";
+  if (view.name === "vocab") html = viewVocab();
+  else if (view.name === "lesson") html = viewLesson(view.arg);
+  else if (view.name === "lessons") html = viewLessons();
+  else if (view.name === "quiz") html = viewQuiz(view.arg);
+  else if (view.name === "sources") html = viewSources();
+  else html = viewHome();
+  app.innerHTML = '<div class="fade">' + html + '</div>';
+  document.querySelectorAll(".tab").forEach(t => {
+    const n = t.dataset.view;
+    const on = n === view.name || (n === "lessons" && view.name === "lesson");
+    t.classList.toggle("on", on);
+  });
+  bind();
+}
+
+/* ============================================================
+   HOME
+   ============================================================ */
+function viewHome() {
+  const p = unitProgress(), due = dueWords().length, st = streak();
+  const todayN = S.days[dayKey()] || 0, goal = 15;
+  const weak = weakSkills();
+  return '' +
+  '<section class="hero">' +
+    '<span class="kicker">Concept 5 · Sharing the Planet</span>' +
+    '<h1>Unit 5 — The Greenhouse Effect<span class="ar">الوحدة الخامسة: تأثير الصوبة · تانية بكالوريا</span></h1>' +
+    '<p class="lede">منصّة تعلّم كاملة للوحدة: كل كلمة من الكتاب، كل درس مشروح من الصفر بالمصري، تدريبات بتفسير لكل اختيار، ومتابعة تقدّم بتحفظ نفسها على جهازك.</p>' +
+    '<div class="hero-meta">' +
+      '<span class="chip acc">منهج 2026/2027</span>' +
+      '<span class="chip">الجزء الأول · ص 140–169</span>' +
+      '<span class="chip">بدون تسجيل دخول</span>' +
+    '</div>' +
+  '</section>' +
+
+  '<div class="card mt16">' +
+    '<div class="ring-wrap">' +
+      ring(p, 96, "الوحدة") +
+      '<div class="ring-meta">' +
+        '<h3>تقدّمك في الوحدة</h3>' +
+        '<p>' + lessonsDone() + ' من ' + LESSONS.length + ' دروس · ' + masteredCount() + ' من ' + VOCAB.length + ' كلمة متقنة</p>' +
+        '<p class="muted mt8">' + (p >= 90 ? "خلّصت الوحدة تقريبًا. راجع الضعيف بس." : p >= 45 ? "نص الطريق. كمّل الدروس الناقصة والمراجعة." : "لسه في البداية — ابدأ بدرس 5.1 أو بمراجعة الكلمات.") + '</p>' +
+      '</div>' +
+    '</div>' +
+  '</div>' +
+
+  '<div class="stats mt12">' +
+    '<div class="stat"><b>' + st + '</b><span>سلسلة أيام 🔥</span></div>' +
+    '<div class="stat"><b>' + due + '</b><span>كلمة مستنية مراجعة</span></div>' +
+    '<div class="stat"><b>' + (S.quiz.n ? accuracy() + '%' : '—') + '</b><span>دقة إجاباتك</span></div>' +
+    '<div class="stat"><b>' + todayN + '/' + goal + '</b><span>هدف النهارده</span></div>' +
+  '</div>' +
+
+  '<div class="card mt12">' +
+    '<div class="row between"><h3 style="font-size:15px">خطة النهارده</h3><span class="muted">' + (todayN >= goal ? "الهدف اكتمل ✓" : "فاضل " + (goal - todayN)) + '</span></div>' +
+    '<div class="q-prog mt12"><i style="width:' + Math.min(100, todayN / goal * 100) + '%"></i></div>' +
+    '<div class="row mt12" style="flex-wrap:wrap">' +
+      '<button class="btn primary" style="flex:1;min-width:150px" data-go="#/quiz/srs">مراجعة ' + due + ' كلمة</button>' +
+      '<button class="btn" style="flex:1;min-width:130px" data-go="#/quiz/all">تدريب سريع</button>' +
+    '</div>' +
+  '</div>' +
+
+  (weak.length ? '<div class="card mt12" style="border-color:rgba(255,180,84,.3);background:rgba(255,180,84,.05)">' +
+    '<div class="row between"><h3 style="font-size:14.5px">نقط محتاجة شغل</h3><span class="chip">' + weak.length + '</span></div>' +
+    weak.slice(0, 3).map(x => '<p class="muted mt8">• ' + (SKILLS[x.k] || x.k) + ' — ' + Math.round(x.ok / x.n * 100) + '% صح من ' + x.n + '</p>').join('') +
+    '<button class="btn sm mt12" data-go="#/quiz/weak">درّب على الضعيف</button>' +
+  '</div>' : '') +
+
+  '<div class="sect"><h2>الدروس</h2><button class="muted" data-go="#/lessons">الكل ←</button></div>' +
+  LESSONS.map(l => lessonRow(l)).join('') +
+
+  '<div class="sect"><h2>الإنجازات</h2><span class="sub">' + Object.keys(S.badges).length + ' / ' + BADGES.length + '</span></div>' +
+  '<div class="badges">' + BADGES.map(b => '<div class="badge ' + (S.badges[b.id] ? "got" : "") + '"><div class="em">' + b.em + '</div><span>' + b.ar + '</span></div>').join('') + '</div>' +
+
+  '<div class="card mt16">' +
+    '<h3 style="font-size:14.5px">مصادر المحتوى</h3>' +
+    '<p class="muted mt8">كل حاجة في الموقع مبنية على كتاب الوزارة نفسه، وأي حاجة مش قادر أتأكد منها مكتوبة بصراحة. راجع صفحة المصادر قبل ما تعتمد على أي معلومة.</p>' +
+    '<button class="btn sm mt12" data-go="#/sources">افتح المصادر</button>' +
+  '</div>';
+}
+
+function lessonRow(l) {
+  const done = !!S.lessons[l.id];
+  return '<button class="lesson-item ' + (done ? "done" : "") + ' mt8" data-go="#/lesson/' + l.id + '">' +
+    '<span class="num">' + l.no + '</span>' +
+    '<span class="li-t"><b>' + l.titleAr + '</b><span class="en">' + l.titleEn + '</span><small>' + l.sec + ' · ص ' + l.pages + '</small></span>' +
+    '<span class="tick">' + '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>' + '</span>' +
+  '</button>';
+}
+
+/* ============================================================
+   VOCAB
+   ============================================================ */
+let vFilter = "all", vQuery = "";
+function viewVocab() {
+  let list = VOCAB.slice();
+  if (vFilter !== "all") {
+    if (vFilter === "due") list = dueWords();
+    else if (vFilter === "mastered") list = list.filter(v => wordMastered(S.words[v.id]));
+    else list = list.filter(v => v.src === vFilter);
+  }
+  if (vQuery) {
+    const q = vQuery.toLowerCase();
+    list = list.filter(v => (v.w + " " + v.ar + " " + v.def).toLowerCase().includes(q));
+  }
+  const chips = [["all", "الكل " + VOCAB.length], ["book", "تمارين الكتاب"], ["text", "من النصوص"], ["audio", "كلمات البودكاست"], ["due", "مستنية مراجعة"], ["mastered", "متقنة"]];
+  return '' +
+  '<div class="sect" style="margin-top:8px"><h2>الكلمات · Vocabulary</h2><span class="sub">' + VOCAB.length + ' كلمة</span></div>' +
+  '<div class="toolbar"><div class="search">' +
+    '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>' +
+    '<input id="vq" placeholder="دوّر على كلمة أو معنى…" value="' + esc(vQuery) + '">' +
+  '</div></div>' +
+  '<div class="filters">' + chips.map(c => '<button class="fchip ' + (vFilter === c[0] ? "on" : "") + '" data-f="' + c[0] + '">' + c[1] + '</button>').join('') + '</div>' +
+
+  '<div class="card tight mt12" style="padding:13px">' +
+    '<p class="muted" style="font-size:12.3px;line-height:1.65">التاجات: <span class="tag book">تمرين الكتاب</span> معناها الكلمة وشرحها الإنجليزي من تمرين المفردات في الكتاب نفسه · <span class="tag text">من النص</span> كلمة أساسية في نصوص الوحدة · <span class="tag extra">البودكاست</span> من صندوق كلمات البودكاست.</p>' +
+  '</div>' +
+
+  '<div class="mt12">' + (list.length ? list.map(wordCard).join("") : '<div class="empty">مفيش نتايج. جرّب كلمة تانية أو غيّر الفلتر.</div>') + '</div>' +
+
+  '<div class="sect"><h2>خرايط المفردات</h2><span class="sub">كلمات مترابطة في المعنى</span></div>' +
+  Object.keys(VGROUPS).map(g => {
+    const ws = VOCAB.filter(v => v.g === g);
+    const gr = VGROUPS[g];
+    return '<div class="card mt8" style="border-color:' + gr.color + '33">' +
+      '<div class="row between"><h3 style="font-size:14px;color:' + gr.color + '">' + gr.ar + '</h3><span class="muted">' + ws.length + '</span></div>' +
+      '<p class="muted mt8" style="font-size:11.5px">' + gr.en + '</p>' +
+      '<div class="pillrow mt8">' + ws.map(w => '<span class="pill">' + w.w + '</span>').join('') + '</div>' +
+      '<div class="hook mt12"><div class="k" style="font-size:11px;margin-bottom:5px">قصة للحفظ</div><div style="font-size:12.6px;line-height:1.75;color:var(--ink-2)">' + VSTORIES[g].ar + '</div></div>' +
+    '</div>';
+  }).join("");
+}
+
+function wordCard(v) {
+  const st = S.words[v.id];
+  const srcTag = v.src === "book" ? '<span class="tag book">تمرين الكتاب</span>' : v.src === "audio" ? '<span class="tag extra">البودكاست</span>' : '<span class="tag text">من النص</span>';
+  const mastered = wordMastered(st);
+  return '<button class="word-card" data-word="' + v.id + '">' +
+    '<div class="wc-top"><div style="min-width:0">' +
+      '<div class="wc-w en">' + esc(v.w) + '</div>' +
+      '<div class="wc-ar">' + v.ar + '</div>' +
+    '</div>' +
+    '<span class="speak-btn" data-say="' + esc(v.w) + '" role="button" aria-label="اسمع">' +
+      '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>' +
+    '</span></div>' +
+    '<div class="wc-def en">' + esc(v.def) + '</div>' +
+    '<div class="wc-foot">' + srcTag +
+      (mastered ? '<span class="tag" style="color:var(--acc);border-color:rgba(56,224,168,.3)">متقنة ✓</span>' : '') +
+      (st && st.box ? '<span class="tag">مراجعة ' + st.box + '/5</span>' : '') +
+    '</div>' +
+  '</button>';
+}
+
+function openWord(id) {
+  const v = VOCAB.find(x => x.id === id); if (!v) return;
+  const st = S.words[id] || { seen: 0, ok: 0, bad: 0, box: 0 };
+  S.words[id] = st; st.seen = (st.seen || 0) + 1;
+  save(); bumpDay(); checkBadges();
+
+  const html = '' +
+  '<div class="grab"></div>' +
+  '<div class="sheet-head"><div style="min-width:0">' +
+    '<h3 class="en">' + esc(v.w) + '</h3>' +
+    '<div class="ar-big">' + v.ar + '</div>' +
+    (v.ipa ? '<div class="muted en" style="margin-top:4px">' + v.ipa + '</div>' : '') +
+  '</div>' +
+  '<button class="speak-btn" data-say="' + esc(v.w) + '" style="width:40px;height:40px;flex:0 0 40px">' +
+    '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg></button>' +
+  '</div>' +
+
+  '<div class="kv"><div class="k">التعريف بالإنجليزي</div><div class="v en">' + esc(v.def) + '</div></div>' +
+  '<div class="kv"><div class="k">بالمصري</div><div class="v">' + v.exp + '</div></div>' +
+  '<div class="kv"><div class="k">مثال من الوحدة</div><div class="v"><span class="en">' + esc(v.ex) + '</span><div class="muted" style="margin-top:6px">' + v.exAr + '</div></div></div>' +
+  (v.syn.length ? '<div class="kv"><div class="k">مرادفات</div><div class="pillrow">' + v.syn.map(x => '<span class="pill syn en">' + esc(x) + '</span>').join('') + '</div></div>' : '') +
+  (v.ant.length ? '<div class="kv"><div class="k">أضداد</div><div class="pillrow">' + v.ant.map(x => '<span class="pill ant en">' + esc(x) + '</span>').join('') + '</div></div>' : '') +
+  '<div class="kv"><div class="k">تركيبات شائعة (collocations)</div><div class="pillrow">' + v.coll.map(x => '<span class="pill en">' + esc(x) + '</span>').join('') + '</div></div>' +
+  '<div class="kv"><div class="k">عائلة الكلمة</div><div class="v en" style="font-size:13px">' + esc(v.fam) + '</div></div>' +
+  '<div class="hook"><div class="k" style="font-size:11px;margin-bottom:5px">حيلة للحفظ</div><div style="font-size:13.2px;line-height:1.75;color:var(--ink-2)">' + v.hook + '</div></div>' +
+  '<div class="row mt16" style="gap:8px">' +
+    '<button class="btn primary" style="flex:1" data-recall="' + v.id + '">اختبرني في الكلمة</button>' +
+    '<button class="btn ghost" data-close="1">قفل</button>' +
+  '</div>' +
+  '<p class="muted mt12" style="font-size:11.5px">المراجعة: ' + (st.box || 0) + '/5 · صح ' + (st.ok || 0) + ' · غلط ' + (st.bad || 0) + '</p>';
+
+  const sh = $("#sheet");
+  sh.innerHTML = html;
+  sh.classList.add("open"); $("#mask").classList.add("open");
+  sh.scrollTop = 0;
+  bindSheet();
+}
+function closeSheet() {
+  $("#sheet").classList.remove("open"); $("#mask").classList.remove("open");
+}
+
+/* ============================================================
+   LESSONS
+   ============================================================ */
+function viewLessons() {
+  return '<div class="sect" style="margin-top:8px"><h2>الدروس</h2><span class="sub">' + lessonsDone() + '/' + LESSONS.length + '</span></div>' +
+    '<p class="muted" style="font-size:12.5px">الترتيب هو ترتيب الكتاب. اقرأ الدرس، وبعدين علّم عليه خلصت، وبعدين اتمرّن.</p>' +
+    LESSONS.map(l => lessonRow(l)).join("") +
+    '<div class="card mt16"><h3 style="font-size:14px">إزاي تذاكر الوحدة دي في 4 أيام</h3>' +
+    '<p class="muted mt8" style="font-size:12.8px;line-height:1.75">يوم 1: درس 5.1 + كلمات المناخ. يوم 2: 5.2 + الأفعال الناقصة. يوم 3: 5.3 + ظروف الدرجة. يوم 4: 5.4 + الكلام المنقول، وفي الآخر امتحان شامل ومراجعة أخطائك.</p></div>';
+}
+
+function viewLesson(id) {
+  const l = LESSONS.find(x => x.id === id);
+  if (!l) return '<div class="empty">الدرس مش موجود.</div>';
+  const done = !!S.lessons[l.id];
+  let out = '<div class="lhead"><div class="en">' + l.no + ' · ' + l.sec + ' · ص ' + l.pages + '</div>' +
+    '<h1>' + l.titleAr + '</h1><div class="sub en">' + l.titleEn + '</div></div>' +
+    '<div class="card mt12" style="background:linear-gradient(150deg,rgba(56,224,168,.10),rgba(67,182,247,.05));border-color:rgba(56,224,168,.22)">' +
+      '<div class="k" style="font-size:11px;color:var(--acc);margin-bottom:6px">الفكرة في سطر</div>' +
+      '<div style="font-size:13.8px;line-height:1.75">' + l.idea + '</div>' +
+    '</div>';
+
+  l.blocks.forEach((b, i) => {
+    out += '<div class="step mt12 ' + (b.cls || "") + '">' +
+      '<h4><span class="dot"></span>' + b.h + '</h4>';
+    (b.p || []).forEach(p => { out += '<p>' + p + '</p>'; });
+    if (b.list) out += '<ul style="margin:10px 0 0;padding:0 18px 0 0;list-style:none">' + b.list.map(x => '<li style="font-size:13.3px;color:var(--ink-2);line-height:1.75;margin-bottom:9px;position:relative;padding-right:14px"><span style="position:absolute;right:0;top:0;color:var(--acc)">•</span>' + x + '</li>').join("") + '</ul>';
+    if (b.eg) out += '<div class="eg"><div class="en">' + esc(b.eg.en) + '</div><div class="ar">' + b.eg.ar + '</div></div>';
+    if (b.table) out += '<table class="tbl"><thead><tr>' + b.table.head.map(h => '<th>' + h + '</th>').join("") + '</tr></thead><tbody>' +
+      b.table.rows.map(r => '<tr>' + r.map((c, ci) => '<td' + (ci === 1 && /^[A-Za-z]/.test(c) ? ' class="en"' : '') + '>' + c + '</td>').join("") + '</tr>').join("") + '</tbody></table>';
+    out += '</div>';
+  });
+
+  out += '<div class="card mt16">' +
+    '<div class="row between"><div><h3 style="font-size:14.5px">' + (done ? "الدرس متعلّم عليه ✓" : "خلصت الدرس ده؟") + '</h3>' +
+    '<p class="muted mt8" style="font-size:12px">التقدّم بيتحفظ على جهازك تلقائيًا.</p></div></div>' +
+    '<div class="row mt12" style="flex-wrap:wrap">' +
+      '<button class="btn ' + (done ? "" : "primary") + '" style="flex:1;min-width:140px" data-lesson="' + l.id + '">' + (done ? "إلغاء التعليم" : "علّم إنك خلصت") + '</button>' +
+      '<button class="btn" style="flex:1;min-width:120px" data-go="#/quiz/all">امتحن نفسك</button>' +
+    '</div>' +
+  '</div>' +
+  '<div class="note">المحتوى ده شرح مبني على كتاب الوزارة (الجزء الأول، ص ' + l.pages + '). الكتاب مش منشور هنا، والصياغة والشرح من عندي.</div>';
+
+  return out;
+}
+
+/* ============================================================
+   QUIZ
+   ============================================================ */
+function viewQuiz(mode) {
+  if (mode === "run") return viewQuizRun();
+  const due = dueWords().length;
+  const wrongN = (S.wrong || []).length;
+  return '<div class="sect" style="margin-top:8px"><h2>التمرين</h2><span class="sub">' + QUIZ.length + ' سؤال</span></div>' +
+  '<div class="card">' +
+    '<h3 style="font-size:15px">اختار نوع التدريب</h3>' +
+    '<p class="muted mt8" style="font-size:12.5px">كل سؤال بيجيبلك تفسير لكل اختيار — ليه صح وليه الباقي غلط. ولو غلطت، الموقع بيقترح سؤال تاني على نفس النقطة.</p>' +
+  '</div>' +
+  '<div class="mt12">' +
+    qMode("srs", "مراجعة الكلمات المستنية", due + " كلمة مستنية مراجعة دلوقتي (تكرار متباعد)", due === 0) +
+    qMode("weak", "درّب على الضعيف", weakSkills().length ? "على النقط اللي دقتك فيها أقل من 70%" : "لسه محتاج تجاوب شوية أسئلة الأول", !weakSkills().length) +
+    qMode("mistakes", "أخطائي", wrongN ? wrongN + " سؤال غلطت فيهم قبل كده" : "مفيش أخطاء محفوظة", !wrongN) +
+    qMode("beginner", "مستوى مبتدئ", "تعريفات ومرادفات وأساسيات السبب والنتيجة", false) +
+    qMode("inter", "مستوى متوسط", "قواعد، كلام منقول، وفهم مقروء", false) +
+    qMode("adv", "مستوى متقدّم", "أسئلة بتحتاج تفكير وتمييز دقيق", false) +
+    qMode("exam", "مستوى الامتحان", "أسئلة على نمط الكتاب بمستوى الامتحان", false) +
+    qMode("all", "امتحان شامل", "كل الأسئلة مختلطة — " + QUIZ.length + " سؤال", false) +
+  '</div>';
+}
+function qMode(k, t, s, off) {
+  return '<button class="lesson-item mt8" data-quiz="' + k + '"' + (off ? ' style="opacity:.55"' : '') + '>' +
+    '<span class="num">' + ({ srs: "↻", weak: "!", mistakes: "✕", beginner: "1", inter: "2", adv: "3", exam: "★", all: "∞" }[k] || "•") + '</span>' +
+    '<span class="li-t"><b>' + t + '</b><small>' + s + '</small></span>' +
+    '<span class="tick" style="opacity:.35">' + '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg>' + '</span></button>';
+}
+
+function buildSession(mode) {
+  let list = [];
+  if (mode === "srs") {
+    const due = dueWords().slice(0, 14);
+    due.forEach(v => list.push(genQuestion(v)));
+    if (!list.length) list = VOCAB.slice(0, 10).map(genQuestion);
+  } else if (mode === "weak") {
+    const ws = weakSkills().map(x => x.k);
+    list = QUIZ.filter(q => ws.includes(q.skill));
+    list = shuffle(list).slice(0, 12);
+  } else if (mode === "mistakes") {
+    const ids = (S.wrong || []).slice(0, 15);
+    list = QUIZ.filter(q => ids.includes(q.id));
+    if (!list.length) list = shuffle(QUIZ.slice()).slice(0, 10);
+  } else if (mode === "all") {
+    list = shuffle(QUIZ.slice()).slice(0, 25);
+  } else {
+    list = QUIZ.filter(q => q.diff === mode);
+    list = shuffle(list).slice(0, 12);
+  }
+  if (!list.length) list = shuffle(QUIZ.slice()).slice(0, 10);
+  return { list, i: 0, ok: 0, bad: 0, answered: false, mode, log: [] };
+}
+
+function shuffle(a) {
+  for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  return a;
+}
+
+/* سؤال مولّد من الكلمة نفسها (active recall) */
+function genQuestion(v) {
+  const others = shuffle(VOCAB.filter(x => x.id !== v.id)).slice(0, 3);
+  const opts = shuffle([v].concat(others)).map(x => ({
+    t: x.ar,
+    why: x.id === v.id ? "صح. ده معنى " + v.w + " — " + v.ar + "." : "غلط. المعنى ده بيخص <b>" + x.w + "</b>، مش " + v.w + "."
+  }));
+  return {
+    id: "g_" + v.id, type: "vocab", diff: "review", skill: "vocab-" + v.g,
+    q: 'What does <b class="en">' + esc(v.w) + '</b> mean?',
+    sub: "استرجاع نشط — من غير ما تبص على الشرح",
+    opts, a: opts.findIndex(o => o.t === v.ar),
+    expl: v.def + " — " + v.exp,
+    wid: v.id
+  };
+}
+
+function viewQuizRun() {
+  if (!session) { go("#/quiz"); return ""; }
+  const q = session.list[session.i];
+  if (!q) return quizSummary();
+  const n = session.list.length;
+  return '<div class="q-top">' +
+      '<button class="muted" data-go="#/quiz">✕ خروج</button>' +
+      '<div class="q-prog"><i style="width:' + (session.i / n * 100) + '%"></i></div>' +
+      '<span class="q-count">' + (session.i + 1) + ' / ' + n + '</span>' +
+    '</div>' +
+    '<div class="card">' +
+      '<div class="row" style="gap:7px;margin-bottom:11px;flex-wrap:wrap">' +
+        '<span class="chip acc">' + (SKILLS[q.skill] || q.skill) + '</span>' +
+        '<span class="chip">' + ({ beginner: "مبتدئ", inter: "متوسط", adv: "متقدّم", exam: "امتحان", review: "مراجعة" }[q.diff] || q.diff) + '</span>' +
+      '</div>' +
+      '<div class="q-stem">' + q.q + '</div>' +
+      (q.sub ? '<div class="q-sub">' + q.sub + '</div>' : '<div style="height:12px"></div>') +
+      '<div id="opts">' + q.opts.map((o, i) =>
+        '<button class="opt" data-opt="' + i + '"><span class="k">' + "ABCD"[i] + '</span><span class="t">' + o.t + '</span></button>'
+      ).join("") + '</div>' +
+      '<div id="fb"></div>' +
+    '</div>';
+}
+
+function answer(i) {
+  const q = session.list[session.i];
+  if (session.answered) return;
+  session.answered = true;
+  const good = i === q.a;
+  const opts = document.querySelectorAll("#opts .opt");
+  opts.forEach((el, k) => {
+    el.setAttribute("disabled", "1");
+    if (k === q.a) el.classList.add("good");
+    else if (k === i) el.classList.add("bad");
+    else el.classList.add("dim");
+  });
+
+  S.quiz.n++; if (good) S.quiz.ok++;
+  const sk = q.skill;
+  S.quiz.bySkill[sk] = S.quiz.bySkill[sk] || { n: 0, ok: 0 };
+  S.quiz.bySkill[sk].n++; if (good) S.quiz.bySkill[sk].ok++;
+
+  if (q.wid) {
+    const w = S.words[q.wid] || { seen: 0, ok: 0, bad: 0, box: 0 };
+    S.words[q.wid] = w;
+    if (good) { w.ok++; w.box = Math.min(5, (w.box || 0) + 1); w.due = Date.now() + SRS[w.box] * DAY; }
+    else { w.bad++; w.box = Math.max(0, (w.box || 0) - 1); w.due = Date.now(); }
+  }
+  if (good) session.ok++; else session.bad++;
+  if (!good) {
+    S.wrong = S.wrong || [];
+    if (QUIZ.some(x => x.id === q.id) && !S.wrong.includes(q.id)) S.wrong.push(q.id);
+  } else if (S.wrong) {
+    S.wrong = S.wrong.filter(x => x !== q.id);
+  }
+  session.log.push({ id: q.id, good, skill: sk });
+  bumpDay(); save(); checkBadges();
+
+  const wrongList = q.opts.map((o, k) => k !== q.a ? '<li><b>' + "ABCD"[k] + '</b> ' + o.why + '</li>' : "").join("");
+  const follow = !good ? followUp(q) : null;
+  $("#fb").innerHTML = '<div class="fb ' + (good ? "ok" : "no") + '">' +
+    '<h4>' + (good ? '<span style="color:var(--ok)">✓ صح</span>' : '<span style="color:var(--bad)">✕ غلط</span>') + '</h4>' +
+    '<div class="why"><b>ليه؟</b> ' + q.expl + '</div>' +
+    (q.opts[q.a].why ? '<div class="why mt8" style="font-size:12.6px;color:var(--ink-3)"><b>الاختيار الصح:</b> ' + q.opts[q.a].why + '</div>' : '') +
+    '<div class="why mt8" style="font-size:12.2px;color:var(--ink-3);margin-top:12px">ليه الباقي غلط:</div>' +
+    '<ul>' + wrongList + '</ul>' +
+    '<div class="fb-actions">' +
+      (follow ? '<button class="btn sm primary" data-follow="1">سؤال تاني على نفس النقطة</button>' : '') +
+      '<button class="btn sm" data-next="1">' + (session.i + 1 >= session.list.length ? "النتيجة" : "السؤال اللي بعده") + '</button>' +
+    '</div>' +
+  '</div>';
+  bind();
+}
+
+function followUp(q) {
+  const pool = QUIZ.filter(x => x.skill === q.skill && x.id !== q.id && !session.list.slice(0, session.i + 1).some(y => y.id === x.id));
+  if (!pool.length) return null;
+  return pool[Math.floor(Math.random() * pool.length)];
+}
+
+function nextQ() {
+  session.answered = false; session.i++;
+  render();
+}
+
+function quizSummary() {
+  const n = session.ok + session.bad;
+  const pct = n ? Math.round(session.ok / n * 100) : 0;
+  if (n >= 10 && pct === 100) { S.badges.perf = true; save(); }
+  if (session.mode === "exam" && pct >= 70) { S.badges.exam = true; save(); }
+  const bySkill = {};
+  session.log.forEach(x => { bySkill[x.skill] = bySkill[x.skill] || { n: 0, ok: 0 }; bySkill[x.skill].n++; if (x.good) bySkill[x.skill].ok++; });
+  const weak = Object.keys(bySkill).filter(k => bySkill[k].ok / bySkill[k].n < 0.7);
+  return '<div class="card center" style="padding:26px 18px">' +
+    ring(pct, 120, "النتيجة") +
+    '<h2 style="font-size:19px;margin-top:16px">' + (pct >= 85 ? "ممتاز" : pct >= 60 ? "كويس، محتاج شوية شغل" : "محتاج تراجع الدرس تاني") + '</h2>' +
+    '<p class="muted mt8">' + session.ok + ' صح من ' + n + '</p>' +
+  '</div>' +
+  '<div class="card mt12"><h3 style="font-size:14px">الأداء في كل نقطة</h3>' +
+    Object.keys(bySkill).map(k => '<div class="row between mt8"><span class="muted">' + (SKILLS[k] || k) + '</span><span class="chip ' + (bySkill[k].ok / bySkill[k].n >= 0.7 ? "acc" : "") + '">' + bySkill[k].ok + '/' + bySkill[k].n + '</span></div>').join("") +
+  '</div>' +
+  (weak.length ? '<div class="card mt12" style="border-color:rgba(255,180,84,.3);background:rgba(255,180,84,.05)">' +
+    '<h3 style="font-size:14px">راجع دي قبل ما تكمل</h3>' +
+    '<p class="muted mt8" style="font-size:12.6px">' + weak.map(k => SKILLS[k] || k).join(" · ") + '</p>' +
+    '<button class="btn sm mt12" data-quiz="weak">درّب على النقط دي</button></div>' : '') +
+  '<div class="row mt16" style="gap:8px">' +
+    '<button class="btn primary" style="flex:1" data-quiz="' + session.mode + '">جلسة تانية</button>' +
+    '<button class="btn" style="flex:1" data-go="#/home">الرئيسية</button>' +
+  '</div>' +
+  '<div class="note">الأسئلة دي مكتوبة على نمط أسئلة الكتاب نفسه. مفيش امتحانات رسمية منشورة للوحدة دي، ومفيش أي «توقّعات امتحان» — راجع صفحة المصادر.</div>';
+}
+
+/* ============================================================
+   SOURCES
+   ============================================================ */
+function viewSources() {
+  return '<div class="sect" style="margin-top:8px"><h2>المصادر</h2><span class="sub">إيه اللي اتأكدت منه وإيه اللي لأ</span></div>' +
+  '<div class="card"><p style="font-size:13.5px;line-height:1.75">القاعدة عندي واحدة: <b>مفيش محتوى منهج من تأليفي</b>. كل كلمة وكل قاعدة وكل رقم في الموقع جاي من كتاب الوزارة نفسه (الجزء الأول، ص 140–169)، وأي حاجة مش قادر أتأكد منها مكتوبة هنا بصراحة بدل ما تتخفي.</p></div>' +
+  '<div class="sect"><h2 style="font-size:15px">مصادر اتفحصت</h2></div>' +
+  SOURCES.map(s => '<div class="src"><span class="verif ' + s.kind + '">' + s.badge + '</span><h4>' + s.t + '</h4><p>' + s.d + '</p>' +
+    (s.u ? '<a class="u" href="' + s.u + '" target="_blank" rel="noopener">' + s.u + '</a>' : '') + '</div>').join("") +
+  '<div class="sect"><h2 style="font-size:15px">اللي مش قادر أتأكد منه</h2><span class="sub">بصراحة</span></div>' +
+  UNVERIFIED.map(s => '<div class="src" style="border-color:rgba(255,180,84,.28);background:rgba(255,180,84,.045)"><span class="verif no">غير متحقَّق</span><h4>' + s.t + '</h4><p>' + s.d + '</p></div>').join("") +
+  '<div class="sect"><h2 style="font-size:15px">فيديوهات — لينكات بحث</h2></div>' +
+  '<div class="card tight"><p class="muted" style="font-size:12.4px;line-height:1.7">مش هحط فيديو مش متأكد إنه بيغطي الوحدة دي. دي لينكات بحث جاهزة على يوتيوب، تفتحها وتشوف بنفسك:</p></div>' +
+  YT_SEARCH.map(y => '<a class="src" style="display:block;text-decoration:none" href="https://www.youtube.com/results?search_query=' + encodeURIComponent(y.q) + '" target="_blank" rel="noopener"><h4 style="color:var(--acc-2)">' + y.t + '</h4><p class="en" style="font-size:11.5px;direction:ltr;text-align:left">youtube.com · ' + esc(y.q) + '</p></a>').join("") +
+  '<div class="note mt16">الموقع ده أداة مساعدة للمذاكرة، ومش بديل عن كتابك. لو أي حاجة هنا اختلفت مع نسخة كتابك، الكتاب هو المرجع.</div>';
+}
+
+/* ============================================================
+   BINDINGS
+   ============================================================ */
+function bind() {
+  document.querySelectorAll("[data-go]").forEach(el => {
+    el.onclick = e => { e.preventDefault(); go(el.dataset.go); };
+  });
+  document.querySelectorAll("[data-quiz]").forEach(el => {
+    el.onclick = e => {
+      e.preventDefault();
+      session = buildSession(el.dataset.quiz);
+      if (location.hash === "#/quiz/run") render(); else go("#/quiz/run");
+    };
+  });
+  document.querySelectorAll("[data-word]").forEach(el => {
+    el.onclick = e => {
+      e.stopPropagation();
+      if (e.target.closest("[data-say]")) { speak(e.target.closest("[data-say]").dataset.say); return; }
+      openWord(el.dataset.word);
+    };
+  });
+  document.querySelectorAll("[data-lesson]").forEach(el => {
+    el.onclick = () => {
+      const id = el.dataset.lesson;
+      if (S.lessons[id]) delete S.lessons[id]; else S.lessons[id] = true;
+      bumpDay(); save(); checkBadges(); render();
+      toast(S.lessons[id] ? "تمام، اتعلّم إنك خلصت الدرس ✓" : "اتشال التعليم");
+    };
+  });
+  document.querySelectorAll("[data-opt]").forEach(el => {
+    el.onclick = () => answer(parseInt(el.dataset.opt, 10));
+  });
+  document.querySelectorAll("[data-next]").forEach(el => { el.onclick = nextQ; });
+  document.querySelectorAll("[data-follow]").forEach(el => {
+    el.onclick = () => {
+      const q = session.list[session.i];
+      const f = followUp(q);
+      if (f) { session.list.splice(session.i + 1, 0, f); nextQ(); toast("سؤال إضافي على نفس النقطة"); }
+    };
+  });
+  const vq = $("#vq");
+  if (vq) {
+    vq.oninput = () => { vQuery = vq.value; const pos = vq.selectionStart; render(); const el = $("#vq"); if (el) { el.focus(); el.setSelectionRange(pos, pos); } };
+  }
+  document.querySelectorAll(".fchip").forEach(el => {
+    el.onclick = () => { vFilter = el.dataset.f; render(); };
+  });
+  const sb = $("#soundBtn");
+  if (sb) {
+    sb.classList.toggle("on", !!S.sound);
+    sb.onclick = () => { S.sound = !S.sound; save(); sb.classList.toggle("on", S.sound); toast(S.sound ? "الصوت شغال" : "الصوت مقفول"); };
+  }
+}
+function bindSheet() {
+  document.querySelectorAll("#sheet [data-say]").forEach(el => {
+    el.onclick = e => { e.stopPropagation(); speak(el.dataset.say); };
+  });
+  document.querySelectorAll("#sheet [data-close]").forEach(el => { el.onclick = closeSheet; });
+  document.querySelectorAll("#sheet [data-recall]").forEach(el => {
+    el.onclick = () => {
+      const v = VOCAB.find(x => x.id === el.dataset.recall);
+      if (!v) return;
+      closeSheet();
+      session = { list: [genQuestion(v)], i: 0, ok: 0, bad: 0, answered: false, mode: "srs", log: [] };
+      go("#/quiz/run");
+    };
+  });
+}
+$("#mask").onclick = closeSheet;
+
+/* init */
+route();
+if (!S.seenIntro) { S.seenIntro = true; save(); }
+
+</script>
+</body>
+  </html>
